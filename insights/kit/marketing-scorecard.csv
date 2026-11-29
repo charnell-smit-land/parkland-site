@@ -1,4 +1,6 @@
-Channel,Month,Money invested,Hours spent,New customers who named it,Sales from those customers,Keep / Change / Stop,Notes
-Example: Local magazine ad,2026-11,150,1,6,420,Keep,Most new regulars mentioned it
-Example: Social media posts,2026-11,0,20,1,35,Change,Lots of likes but few new customers
-Example: A friend told me,2026-11,0,0,8,610,Keep,Try a simple referral thank-you card
+Channel,Goal,Number to watch,Month,Money invested,Hours spent,Result,Feeds the next goal?,Keep / Change / Stop,Notes
+Example: Instagram posts,Get found,New local followers,2026-11,0,8,40,Not yet,Change,Add a reason to stop by in each post
+Example: Google Business Profile,Get found,Searches and direction requests,2026-11,0,1,310,Yes,Keep,Most direction requests come on weekends
+Example: Weekly email,Bring them back,Visits for the weekly special,2026-11,0,2,55,Yes,Keep,Fridays work best
+Example: Local magazine ad,Win customers,New customers who named it,2026-11,150,1,6,Yes,Keep,Keep asking every new customer how they found us
+Example: A friend told me,Win customers,New customers who named it,2026-11,0,0,8,Yes,Keep,Try a simple referral thank-you card

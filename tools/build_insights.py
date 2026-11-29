@@ -57,6 +57,29 @@ FIGURES = {
 <text x="238" y="428" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="14" fill="#5A6068">CUSTOMERS FEEL IT →</text>
 <text x="0" y="0" transform="translate(18 194) rotate(-90)" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="14" fill="#5A6068">HAPPENS OFTEN →</text>
 </svg>''',
+"goals": '''<svg viewBox="0 0 440 330" role="img" aria-labelledby="fig-t" xmlns="http://www.w3.org/2000/svg">
+<title id="fig-t">Five marketing goals in order, each with its own number: get found, grow your audience, start conversations, win customers and bring them back</title>
+<rect x="0" y="0" width="440" height="56" rx="12" fill="#F2F4F4"/>
+<circle cx="28" cy="28" r="15" fill="#C8F04B"/><text x="28" y="34" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="15" fill="#121417">1</text>
+<text x="54" y="25" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="19" fill="#121417">Get Found</text>
+<text x="54" y="45" font-family="IBM Plex Mono, monospace" font-size="13" fill="#5A6068">WATCH: SEARCHES, PROFILE VIEWS</text>
+<rect x="0" y="66" width="440" height="56" rx="12" fill="#F2F4F4"/>
+<circle cx="28" cy="94" r="15" fill="#C8F04B"/><text x="28" y="100" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="15" fill="#121417">2</text>
+<text x="54" y="91" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="19" fill="#121417">Grow Your Audience</text>
+<text x="54" y="111" font-family="IBM Plex Mono, monospace" font-size="13" fill="#5A6068">WATCH: SIGNUPS, FOLLOWS</text>
+<rect x="0" y="132" width="440" height="56" rx="12" fill="#F2F4F4"/>
+<circle cx="28" cy="160" r="15" fill="#C8F04B"/><text x="28" y="166" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="15" fill="#121417">3</text>
+<text x="54" y="157" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="19" fill="#121417">Start Conversations</text>
+<text x="54" y="177" font-family="IBM Plex Mono, monospace" font-size="13" fill="#5A6068">WATCH: CALLS, INQUIRIES</text>
+<rect x="0" y="198" width="440" height="56" rx="12" fill="#F2F4F4"/>
+<circle cx="28" cy="226" r="15" fill="#C8F04B"/><text x="28" y="232" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="15" fill="#121417">4</text>
+<text x="54" y="223" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="19" fill="#121417">Win Customers</text>
+<text x="54" y="243" font-family="IBM Plex Mono, monospace" font-size="13" fill="#5A6068">WATCH: NEW SALES</text>
+<rect x="0" y="264" width="440" height="56" rx="12" fill="#F2F4F4"/>
+<circle cx="28" cy="292" r="15" fill="#C8F04B"/><text x="28" y="298" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="15" fill="#121417">5</text>
+<text x="54" y="289" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="19" fill="#121417">Bring Them Back</text>
+<text x="54" y="309" font-family="IBM Plex Mono, monospace" font-size="13" fill="#5A6068">WATCH: REPEAT VISITS</text>
+</svg>''',
 "channels": '''<svg viewBox="0 0 440 330" role="img" aria-labelledby="fig-t" xmlns="http://www.w3.org/2000/svg">
 <title id="fig-t">Illustration: channel A gets a lot of attention but brings few customers, channel B gets less attention but brings more customers</title>
 <text x="0" y="22" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="24" fill="#121417">Channel A</text>

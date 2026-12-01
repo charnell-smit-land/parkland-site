@@ -87,7 +87,7 @@ ARTICLES = [
   ("figure", "customers", "An illustration of a common pattern: one small group of customers drives most of the repeat business."),
   ("h2", "How to Find Them Without Fancy Tools"),
   ("p", "Export your customer list from whatever you already use, whether that is a booking system, a point of sale, an online store or even invoices. Then sort it three ways: who spent the most, who came back most often and who bought most recently. The names that show up near the top of all three are your core group."),
-  ("example", "Picture a hair salon that sorts a year of bookings and finds its most loyal clients almost all started with the same service, a consultation and trim, while clients who started with a single color appointment rarely return. Promoting the consultation first sends more new clients down the path its best clients took."),
+  ("example", "Picture a hair salon that sorts a year of bookings and finds its longest-standing clients almost all started with the same service, a consultation and trim, while clients who started with a single color appointment rarely return. Promoting the consultation first sends more new clients down the path its best clients took."),
   ("h2", "The Move"),
   ("steps", [
     ("Sort Your Customer List", "Rank customers by total spend, number of visits and most recent visit. Mark the people who rank high on all three."),

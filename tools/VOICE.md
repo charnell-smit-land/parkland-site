@@ -6,7 +6,7 @@ Write like Charnell talking to a small business owner across the table: warm, di
 - Never use em dashes. Use periods, commas or "and" instead.
 - Headings in Title Case.
 - Say "investment," never "cost" or "expense," when talking about what clients pay.
-- Industry agnostic: rotate examples across retail, beauty and wellness, services, childcare and education, food and beverage. No single industry dominates, and rotate between businesses that sell products and businesses that sell services.
+- Industry agnostic: rotate examples across retail, beauty and wellness, services, childcare and education, food and beverage. Never use the word "loyalty" (it feels transactional); say repeat business, returning customers or long-term clients instead. No single industry dominates, and rotate between businesses that sell products and businesses that sell services.
 - Examples are clearly illustrative ("Picture a salon that..."), never presented as real clients.
 - No invented statistics or studies. If a number is a guess, it is an illustration and labeled that way.
 - Avoid AI tells: no "In today's fast-paced world," no "Let's dive in," no "game-changer," no "unlock," no "leverage," no "It's not just X, it's Y," no rhetorical question chains, no tidy triplets everywhere.

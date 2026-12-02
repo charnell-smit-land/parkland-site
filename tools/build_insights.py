@@ -98,6 +98,25 @@ FIGURES = {
 <text x="14" y="319" font-family="IBM Plex Sans, sans-serif" font-weight="600" font-size="16" fill="#121417">The one that works</text>
 <text x="440" y="22" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="14" fill="#5A6068">ILLUSTRATION</text>
 </svg>''',
+"worth": '''<svg viewBox="0 0 440 372" role="img" aria-labelledby="fig-t" xmlns="http://www.w3.org/2000/svg">
+<title id="fig-t">Average sale times visits a year times the share you keep equals what a customer is worth, which sets the most you should pay to win one</title>
+<rect x="0" y="0" width="440" height="54" rx="12" fill="#F2F4F4"/>
+<text x="18" y="24" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="19" fill="#121417">Average Sale</text>
+<text x="18" y="44" font-family="IBM Plex Mono, monospace" font-size="13" fill="#5A6068">WHAT ONE VISIT BRINGS IN</text>
+<text x="220" y="82" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="22" fill="#0B5D5B">×</text>
+<rect x="0" y="92" width="440" height="54" rx="12" fill="#F2F4F4"/>
+<text x="18" y="116" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="19" fill="#121417">Visits a Year</text>
+<text x="18" y="136" font-family="IBM Plex Mono, monospace" font-size="13" fill="#5A6068">HOW OFTEN THEY BUY AGAIN</text>
+<text x="220" y="174" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="22" fill="#0B5D5B">×</text>
+<rect x="0" y="184" width="440" height="54" rx="12" fill="#F2F4F4"/>
+<text x="18" y="208" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="19" fill="#121417">Share You Keep</text>
+<text x="18" y="228" font-family="IBM Plex Mono, monospace" font-size="13" fill="#5A6068">WHAT IS LEFT AFTER COSTS</text>
+<text x="220" y="266" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="22" fill="#0B5D5B">=</text>
+<rect x="0" y="276" width="440" height="58" rx="12" fill="#C8F04B"/>
+<text x="18" y="303" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="21" fill="#121417">What a Customer Is Worth</text>
+<text x="18" y="323" font-family="IBM Plex Mono, monospace" font-size="13" fill="#121417">PAY LESS THAN THIS TO WIN ONE</text>
+<text x="0" y="364" font-family="IBM Plex Mono, monospace" font-size="14" fill="#5A6068">ONE YEAR, ONE CUSTOMER</text>
+</svg>''',
 }
 
 def esc(s):
@@ -174,6 +193,21 @@ def kit_html(a):
         return ""
     if k["type"] == "download":
         action = f'<a class="btn btn-dark" href="{k["file"]}" download>{esc(k["label"])}</a><p class="kit-small">Opens in Excel, Numbers or Google Sheets.</p>'
+    elif k["type"] == "ad":
+        action = '''<form class="leak" onsubmit="return false">
+<label for="ad-a">Average sale<input id="ad-a" type="number" min="0" inputmode="decimal" placeholder="$70"></label>
+<label for="ad-v">Times a customer buys in a year<input id="ad-v" type="number" min="0" inputmode="decimal" placeholder="8"></label>
+<label for="ad-m">Share you keep after costs, %<input id="ad-m" type="number" min="0" max="100" inputmode="decimal" placeholder="40"></label>
+</form>
+<p class="leak-out" id="ad-out" aria-live="polite">Enter your numbers to see what a customer is worth.</p>
+<script>
+(function(){var a=document.getElementById("ad-a"),v=document.getElementById("ad-v"),m=document.getElementById("ad-m"),o=document.getElementById("ad-out");
+function d(n){return "$"+Math.round(n).toLocaleString("en-US")}
+function run(){var A=+a.value,V=+v.value,M=+m.value;if(!(A>0)||!(V>0)||!(M>0)||M>100){o.textContent="Enter your numbers to see what a customer is worth.";return}
+var w=A*V*M/100,c=w/3,t=c*4;
+o.textContent="A customer is worth about "+d(w)+" a year to you. Paying all of that to win one would leave nothing to earn, so a careful limit is about a third: "+d(c)+" per new customer. A one-month test sized to win about 4 customers at that limit is about "+d(t)+".";}
+[a,v,m].forEach(function(e){e.addEventListener("input",run)});})();
+</script>'''
     else:
         action = '''<form class="leak" onsubmit="return false">
 <label for="lk-v">Visitors last month<input id="lk-v" type="number" min="1" inputmode="numeric" placeholder="2,000"></label>

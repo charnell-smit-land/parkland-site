@@ -32,6 +32,7 @@ ARTICLES = [
     ("Set the Most You Will Pay to Win One", "Pick a limit below that number so each new customer still leaves room to earn. Write it down before you spend anything."),
     ("Run a Small, Time-Boxed Test", "Run one ad with one goal for one month, and ask every new customer how they found you. Divide what you spent by the customers it brought in. Well under your limit, grow it. Close to it, change one thing. Over it, stop."),
   ]),
+  ("p", "Next week we will look at what to do once an ad is running. Adding more money is not the automatic answer, whether an ad has stopped working or is working well."),
  ],
  "check": [
   "Do you know what one customer is worth to you over a year?",

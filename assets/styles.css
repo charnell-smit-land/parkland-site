@@ -375,3 +375,31 @@ p { margin: 0; }
 }
 
 .timeline .when { font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal); }
+
+/* Services list and team roster (layout variety) */
+.svc { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 48px 72px; align-items: start; }
+.svc-intro { display: flex; flex-direction: column; gap: 24px; align-items: flex-start; position: sticky; top: 32px; }
+.svc-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line-2); }
+.svc-list li { border-bottom: 1px solid var(--line-2); }
+.svc-list a { display: flex; gap: 24px; padding: 28px 8px; color: var(--ink); text-decoration: none; border-radius: 12px; transition: background-color .15s ease; }
+.svc-list a:hover { background: var(--mist); color: var(--ink); }
+.svc-n { font-family: var(--display); font-weight: 700; font-size: 20px; color: var(--teal); min-width: 32px; line-height: 1.3; }
+.svc-body { display: flex; flex-direction: column; gap: 6px; }
+.svc-body strong { font-family: var(--display); font-size: 24px; line-height: 1.2; letter-spacing: -0.01em; }
+.svc-body span { color: var(--ink-2); }
+.svc-start a { background: var(--night); color: #fff; padding-left: 24px; padding-right: 24px; margin: 12px 0; }
+.svc-start a:hover { background: #000; color: #fff; }
+.svc-start .svc-n { color: var(--accent); }
+.svc-start .svc-body span { color: var(--night-text); }
+@media (max-width: 860px) { .svc { grid-template-columns: 1fr; } .svc-intro { position: static; } }
+@media (max-width: 480px) { .svc-list a { gap: 16px; padding: 24px 4px; } .svc-start a { padding-left: 18px; padding-right: 18px; } .svc-body strong { font-size: 21px; } }
+@media (prefers-reduced-motion: reduce) { .svc-list a { transition: none; } }
+
+.bench { display: flex; flex-direction: column; gap: 56px; }
+.bench-intro { max-width: 760px; margin: 0 auto; text-align: center; display: flex; flex-direction: column; gap: 20px; }
+.roster { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 48px; }
+.roster li { display: flex; flex-direction: column; gap: 8px; padding-top: 20px; border-top: 2px solid var(--ink); }
+.roster strong { font-family: var(--display); font-size: 21px; line-height: 1.25; letter-spacing: -0.01em; }
+.roster span { color: var(--ink-2); }
+@media (max-width: 960px) { .roster { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .roster { grid-template-columns: 1fr; gap: 28px; } .bench-intro { text-align: left; } }

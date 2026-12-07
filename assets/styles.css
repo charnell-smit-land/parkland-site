@@ -451,3 +451,17 @@ p { margin: 0; }
 .beliefs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 @media (max-width: 1024px) { .beliefs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .beliefs { grid-template-columns: 1fr; } }
+
+/* Service pages: same visual language as the home page */
+.teal-band .h2 { color: #fff; }
+.teal-band .steps:has(> li:nth-child(4)) { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
+@media (max-width: 1024px) { .teal-band .steps:has(> li:nth-child(4)) { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
+@media (max-width: 600px) { .teal-band .steps:has(> li:nth-child(4)) { grid-template-columns: 1fr !important; } }
+.teal-band .step .num { width: 40px; height: 40px; border-radius: 999px; background: var(--accent); color: var(--night); font: 700 16px var(--display); display: grid; place-items: center; }
+.teal-band .step h3 { color: #fff; }
+.mist .card.plain { border-top: 4px solid var(--accent); }
+.mini-example { border-top-color: var(--line); }
+.fit { border-top-width: 4px; }
+.fit:first-child { border-top-color: var(--teal); }
+.service-row .example, .detail .example { border-left: 4px solid var(--accent); }
+.service-row .eyebrow { display: inline-block; align-self: flex-start; background: var(--night); color: var(--accent); border-radius: 999px; padding: 4px 12px; font-size: 12px; }

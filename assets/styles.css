@@ -424,3 +424,22 @@ p { margin: 0; }
 .teal-band .steps, .dark-block > .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @media (max-width: 720px) { .teal-band .steps, .dark-block > .grid { grid-template-columns: 1fr; } }
 @media (max-width: 960px) { .hero > .panel { max-width: 560px; } .hero .bars { max-height: 150px; } }
+
+/* Testimonials */
+.words { display: flex; flex-direction: column; gap: 40px; }
+.words-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); grid-template-rows: auto auto; gap: 20px; }
+.word { margin: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; padding: 32px; border-radius: 20px; background: var(--mist); }
+.word blockquote { margin: 0; }
+.word blockquote p { font-size: 18px; line-height: 1.6; color: var(--ink); }
+.word blockquote p::before { content: "\201C"; display: block; font-family: var(--display); font-weight: 700; font-size: 56px; line-height: 0.6; color: var(--teal); margin-bottom: 14px; }
+.word-lead { grid-row: span 2; background: var(--night); }
+.word-lead blockquote p { font-family: var(--display); font-weight: 600; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.3; letter-spacing: -0.01em; color: #fff; }
+.word-lead blockquote p::before { color: var(--accent); font-size: 72px; }
+.word figcaption { display: flex; flex-direction: column; gap: 2px; padding-top: 16px; border-top: 1px solid var(--line-2); }
+.word-lead figcaption { border-top-color: var(--night-line); }
+.word figcaption strong { font-size: 16px; }
+.word figcaption span { font-size: 14px; color: var(--muted); }
+.word-lead figcaption strong { color: #fff; }
+.word-lead figcaption span { color: var(--night-text); }
+@media (max-width: 860px) { .words-grid { grid-template-columns: 1fr; } .word-lead { grid-row: auto; } }
+@media (max-width: 480px) { .word { padding: 24px; } }

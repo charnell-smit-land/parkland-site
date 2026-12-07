@@ -3,7 +3,7 @@
 Take the first unchecked topic each week, then check it off. Charnell can reorder or add topics anytime.
 
 - [x] How Do I Know If My Marketing Is Actually Working?
-- [ ] How Much Should a Small Business Spend on Ads?
+- [x] How Much Should a Small Business Spend on Ads?
   - Angle (from Charnell, Nov 28): debunk both myths. Ads are not only for businesses with huge budgets, and spending more does not mean it is working. Follow-up to the Nov 30 marketing post: every channel has a job, and this asks what that job is worth paying for. Keep it to paid ads (Google, Meta, local placements), for small and micro businesses.
   - Core idea: set the budget from what a customer is worth, not from what others spend. Percentage rules of thumb (the SBA's often quoted 7 to 8 percent of revenue for businesses under $5M with healthy margins) are a loose reference, not the answer.
   - Section idea: What About Brands Spending Hundreds of Thousands? Much ad credit is borrowed (people who would have bought anyway: brand searches, existing customers, word of mouth, last click gets credit). We only hear the success stories. Big budgets that are earned come from the same math a micro business can do. Copy the math, not the budget. Simple test at any size: pause or cut the ad for a couple of weeks or in one location and see if sales actually drop.
@@ -26,6 +26,7 @@ Take the first unchecked topic each week, then check it off. Charnell can reorde
 - [ ] When Is the Right Time to Hire a Business Consultant?
 
 ## Published
+- 2026-12-07: How Much Should a Small Business Spend on Ads?
 - 2026-11-30: How Do I Know If My Marketing Is Actually Working?
 - 2026-11-25: Why Are My Sales Flat When My Traffic Is Up?
 - 2026-11-25: How Do I Know Which Customers Are Worth Focusing On?

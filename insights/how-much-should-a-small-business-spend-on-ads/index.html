@@ -14,7 +14,6 @@
 <meta property="og:image" content="https://parkland.consulting/assets/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Parkland Consulting Group. Grow on Patterns, Not Hunches. Founded by Charnell Smith-Landry.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Parkland Insights" href="/insights/feed.xml">
@@ -159,6 +158,9 @@ o.textContent="A customer is worth about "+d(w)+" a year to you. Paying all of t
 document.querySelectorAll(".sub-toggle").forEach(function(t){var item=t.closest(".has-sub");t.addEventListener("click",function(e){e.stopPropagation();var o=item.classList.toggle("sub-open");t.setAttribute("aria-expanded",o?"true":"false");});});
 document.addEventListener("click",function(e){document.querySelectorAll(".has-sub.sub-open").forEach(function(i){if(!i.contains(e.target)){i.classList.remove("sub-open");i.querySelector(".sub-toggle").setAttribute("aria-expanded","false");}});});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"){document.querySelectorAll(".has-sub.sub-open").forEach(function(i){i.classList.remove("sub-open");var t=i.querySelector(".sub-toggle");t.setAttribute("aria-expanded","false");t.focus();});}});})();
+</script>
+<script>
+(function(){document.querySelectorAll("[data-clamp] > div > p:last-child").forEach(function(p,i){p.classList.add("clamp");if(p.scrollHeight<=p.clientHeight+2){p.classList.remove("clamp");return;}p.id=p.id||("tl-"+i);var b=document.createElement("button");b.type="button";b.className="more";b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls",p.id);b.textContent="See more";b.addEventListener("click",function(){var o=p.classList.toggle("clamp");b.setAttribute("aria-expanded",o?"false":"true");b.textContent=o?"See more":"See less";});p.after(b);});})();
 </script>
 </body>
 </html>

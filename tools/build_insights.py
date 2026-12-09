@@ -117,6 +117,20 @@ FIGURES = {
 <text x="18" y="323" font-family="IBM Plex Mono, monospace" font-size="13" fill="#121417">PAY LESS THAN THIS TO WIN ONE</text>
 <text x="0" y="364" font-family="IBM Plex Mono, monospace" font-size="14" fill="#5A6068">ONE YEAR, ONE CUSTOMER</text>
 </svg>''',
+"checkin": '''<svg viewBox="0 0 440 304" role="img" aria-labelledby="fig-t" xmlns="http://www.w3.org/2000/svg">
+<title id="fig-t">The weekly ad check-in: well under your limit, keep it and add money in small steps. Close to your limit, refresh one thing. Over your limit, pause it and do not add money.</title>
+<text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="14" fill="#5A6068">EACH WEEK: SPENT ÷ NEW CUSTOMERS</text>
+<rect x="0" y="36" width="440" height="72" rx="12" fill="#C8F04B"/>
+<text x="18" y="66" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="21" fill="#121417">Well Under Your Limit</text>
+<text x="18" y="92" font-family="IBM Plex Mono, monospace" font-size="14" fill="#121417">KEEP IT. ADD MONEY IN SMALL STEPS</text>
+<rect x="0" y="120" width="440" height="72" rx="12" fill="#F2F4F4"/>
+<text x="18" y="150" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="21" fill="#121417">Close to Your Limit</text>
+<text x="18" y="176" font-family="IBM Plex Mono, monospace" font-size="14" fill="#0B5D5B">REFRESH ONE THING, SAME BUDGET</text>
+<rect x="0" y="204" width="440" height="72" rx="12" fill="#111416"/>
+<text x="18" y="234" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="21" fill="#FFFFFF">Over Your Limit</text>
+<text x="18" y="260" font-family="IBM Plex Mono, monospace" font-size="14" fill="#C8F04B">PAUSE IT. DO NOT ADD MONEY</text>
+<text x="0" y="300" font-family="IBM Plex Mono, monospace" font-size="14" fill="#5A6068">SAME DAY, EVERY WEEK</text>
+</svg>''',
 }
 
 def esc(s):

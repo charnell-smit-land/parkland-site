@@ -32,7 +32,6 @@ ARTICLES = [
     ("Refresh Before You Add Money", "When results slip toward your limit, change one thing and give it a week. If they do not come back, pause the ad. When an ad is working, grow it in small steps and keep checking."),
     ("Keep a Mix Running", "Run two or three kinds of ads at once, like a short video, a photo and an offer. Move money toward what people respond to and keep a small share for testing the next idea."),
   ]),
-  ("p", "We are taking a short break for the holidays. When we are back in January, we will look at why customers try a business once and never come back, just in time for the new faces the holidays bring in."),
  ],
  "check": [
   "Do you look at your ad results on a set day, or only when something feels off?",

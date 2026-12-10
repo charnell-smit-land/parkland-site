@@ -14,8 +14,20 @@ Take the first unchecked topic each week, then check it off. Charnell can reorde
   - Core idea: do not set it and forget it. More money is not the automatic answer either way: do not keep adding money to an ad that has stopped working, and do not keep adding money to one just because it is working.
   - Cover: checking results on a regular rhythm, refreshing an ad when results slip, and running a mix of ad types (short videos, photos, simple offers) to see what people respond to.
   - No invented "ideal run time." There is no single right number; say to watch the results and change the ad when they slip.
+- [ ] How Do I Keep My Business Steady Through the Holiday Slowdown?
+  - Publishes Monday, December 21 (Charnell, Dec 9). The holiday post and the last post of the year. The blog is off December 28 and back Monday, January 4.
+  - Open with warm holiday wishes: "Happy Holidays and Happy New Year." Use that wording, not "Merry Christmas," so it fits every reader.
+  - Angle: help small business owners carry their business through the rest of the year, when things usually go quiet. Practical and calm, not a sales push.
+  - Cover: staying in touch with customers during the quiet weeks, protecting cash, and using the slow time to look back at the year (what worked, what repeated, which customers came back) so January starts strong.
+  - Pattern Kit: a short year-end review sheet (download, CSV under insights/kit/).
+  - Close with a short note that the blog is taking a break and is back Monday, January 4 with a post on getting into your plan for the new year. Wish readers Happy Holidays and Happy New Year again.
+- [ ] How Do I Turn Last Year's Numbers Into This Year's Plan?
+  - Publishes Monday, January 4 (Charnell, Dec 9). The New Year post: new beginnings, new plans, new strategies, new roadmaps. Mostly a practical roadmap post. Open with a short Happy New Year.
+  - Assume a calendar fiscal year (most of our readers run on one), so January is when owners should be jumping into their roadmap.
+  - Core message: data informs everything. Every decision we write about, from marketing to hiring to scaling, starts from the numbers you already have. This year the blog is a weekly habit for making decisions that way.
+  - Mostly roadmap: how to read what last year told you and turn it into a simple plan for the year. Keep the look ahead to the blog to a line or two near the end (what's coming on the blog this year).
 - [ ] Why Do Customers Try Us Once and Never Come Back?
-  - Timing: good fit for the first January post, when businesses see a wave of first-time customers after the holidays.
+  - Timing: moved to Monday, January 11 (Charnell, Dec 9), still a good fit for the wave of first-time customers after the holidays.
 - [ ] What Numbers Should a Small Business Owner Check Every Week?
 - [ ] How Do I Grow Without Burning Out My Team?
 - [ ] How Do I Make Better Decisions With the Data I Already Have?

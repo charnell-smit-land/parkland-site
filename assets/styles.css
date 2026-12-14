@@ -281,6 +281,13 @@ p { margin: 0; }
 .ins-card h2 a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .ins-card p { color: var(--ink-2); }
 .ins-card .text-link { margin-top: auto; }
+.ins-card.is-latest { grid-column: 1 / -1; background: var(--accent); border-color: var(--accent); padding: 36px; }
+.ins-card.is-latest:hover { border-color: var(--ink); }
+.ins-card.is-latest .tag { color: var(--ink); display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.ins-card.is-latest h2 { font-size: clamp(26px, 3vw, 36px); max-width: 22ch; }
+.ins-card.is-latest p { color: var(--ink); max-width: 62ch; }
+.ins-card.is-latest .text-link { color: var(--ink); }
+.latest-badge { background: var(--ink); color: var(--accent); border-radius: 999px; padding: 5px 12px; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; }
 .article { max-width: 800px; padding-top: 72px; padding-bottom: 80px; display: flex; flex-direction: column; gap: 36px; }
 .art-head { display: flex; flex-direction: column; gap: 16px; }
 .art-head .h1 { font-size: clamp(36px, 5vw, 56px); text-wrap: balance; }

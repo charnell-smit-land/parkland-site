@@ -302,12 +302,12 @@ def build():
         open(os.path.join(ROOT, "insights", a["slug"], "index.html"), "w").write(page)
 
     # Index page
-    cards = "\n".join(f'''<article class="ins-card">
-<p class="tag"><time datetime="{a["date"]}">{fmt_date(a["date"])}</time></p>
+    cards = "\n".join(f'''<article class="ins-card{' is-latest' if i == 0 else ''}">
+<p class="tag">{'<span class="latest-badge">Latest Signal</span> ' if i == 0 else ''}<time datetime="{a["date"]}">{fmt_date(a["date"])}</time></p>
 <h2 class="h3"><a href="/insights/{a["slug"]}/">{esc(a["title"])}</a></h2>
 <p>{esc(a["description"])}</p>
 <a class="text-link" href="/insights/{a["slug"]}/" aria-hidden="true" tabindex="-1">Read the Post</a>
-</article>''' for a in ARTICLES)
+</article>''' for i, a in enumerate(ARTICLES))
     url = SITE + "/insights/"
     schema = [{"@context": "https://schema.org", "@type": "Blog", "name": "The Signal: The Parkland Blog", "url": url,
                "description": "Every Monday, one signal your business is sending you and what to do about it. Short, practical reads on marketing, digital and technology for small and growing businesses, each with a free tool you can use today.",

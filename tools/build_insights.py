@@ -155,7 +155,7 @@ def page_shell():
     header = src[body_start:main_start]
     footer = src[main_end:]
     header = header.replace('<a href="/about/" aria-current="page">About</a>', '<a href="/about/">About</a>')
-    header = header.replace('<a href="/insights/">Insights</a>', '<a href="/insights/" aria-current="page">Insights</a>')
+    header = header.replace('<a href="/insights/">Blog</a>', '<a href="/insights/" aria-current="page">Blog</a>')
     css = re.search(r'<link rel="stylesheet" href="/assets/styles\.css\?v=[0-9a-f]+">', src).group(0)
     return header, footer, css
 
@@ -179,7 +179,7 @@ def head(title, desc, url, css, ogtype, schema):
 <meta property="og:image:alt" content="Parkland Consulting Group. Grow on Patterns, Not Hunches. Founded by Charnell Smith-Landry.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="alternate" type="application/rss+xml" title="Parkland Insights" href="/insights/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="The Signal by Parkland" href="/insights/feed.xml">
 <link rel="preload" href="/assets/fonts/bricolage-grotesque.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="/assets/fonts/ibm-plex-sans.woff" as="font" type="font/woff" crossorigin>
 {css}
@@ -261,11 +261,11 @@ def build():
              "acceptedAnswer": {"@type": "Answer", "text": a["answer"]}}]},
         ]
         checks = "".join(f"<li>{esc(c)}</li>" for c in a["check"])
-        page = head(f"{a['title']} | Parkland Insights", a["description"], url, css, "article", schema) + header + f'''<main id="main">
+        page = head(f"{a['title']} | The Signal by Parkland", a["description"], url, css, "article", schema) + header + f'''<main id="main">
 <article class="wrap article">
 <header class="art-head">
-<a class="text-link" href="/insights/" style="align-self:flex-start;font-size:15px">All Insights</a>
-<p class="eyebrow">Insights · The Parkland Blog · {esc(a["tag"])}</p>
+<a class="text-link" href="/insights/" style="align-self:flex-start;font-size:15px">All Posts</a>
+<p class="eyebrow">The Signal · The Parkland Blog</p>
 <h1 class="h1 sm">{esc(a["title"])}</h1>
 <p class="art-meta">Parkland Consulting Group · <time datetime="{a["date"]}">{fmt_date(a["date"])}</time> · {mins} min read</p>
 </header>
@@ -303,24 +303,24 @@ def build():
 
     # Index page
     cards = "\n".join(f'''<article class="ins-card">
-<p class="tag">{esc(a["tag"])} · <time datetime="{a["date"]}">{fmt_date(a["date"])}</time></p>
+<p class="tag"><time datetime="{a["date"]}">{fmt_date(a["date"])}</time></p>
 <h2 class="h3"><a href="/insights/{a["slug"]}/">{esc(a["title"])}</a></h2>
 <p>{esc(a["description"])}</p>
-<a class="text-link" href="/insights/{a["slug"]}/" aria-hidden="true" tabindex="-1">Read the Insight</a>
+<a class="text-link" href="/insights/{a["slug"]}/" aria-hidden="true" tabindex="-1">Read the Post</a>
 </article>''' for a in ARTICLES)
     url = SITE + "/insights/"
-    schema = [{"@context": "https://schema.org", "@type": "Blog", "name": "Parkland Insights: The Parkland Blog", "url": url,
-               "description": "Short, practical answers to the questions small business owners ask, built on the patterns behind growth.",
+    schema = [{"@context": "https://schema.org", "@type": "Blog", "name": "The Signal: The Parkland Blog", "url": url,
+               "description": "Every Monday, one signal your business is sending you and what to do about it. Short, practical reads on marketing, digital and technology for small and growing businesses, each with a free tool you can use today.",
                "publisher": org,
                "blogPost": [{"@type": "BlogPosting", "headline": a["title"], "url": f"{SITE}/insights/{a['slug']}/", "datePublished": a["date"]} for a in ARTICLES]}]
-    page = head("Insights: The Parkland Blog | Parkland Consulting Group",
-                "Short, practical answers to the questions small business owners ask, built on the patterns behind growth.",
+    page = head("The Signal: The Parkland Blog | Parkland Consulting Group",
+                "Every Monday, one signal your business is sending you and what to do about it. Practical reads on marketing, digital and technology for small businesses.",
                 url, css, "website", schema) + header + f'''<main id="main">
 <section class="wrap page-hero stack-lg" style="padding-bottom:48px">
-<p class="eyebrow">Insights · The Parkland Blog</p>
-<h1 class="h1 sm">Patterns Worth Knowing.</h1>
-<p class="lede">Our blog, with a new post every Monday. Short, practical answers to the questions business owners ask most. Each one names the pattern behind the problem and the move that fixes it, and comes with a free Pattern Kit: a tool, template or tip you can use today.</p>
-<div class="ins-format"><span><b>The question</b> you're asking</span><span><b>The pattern</b> behind it</span><span><b>The move</b> to make</span><span><b>A free tool</b> to use today</span></div>
+<p class="eyebrow">The Parkland Blog · New Every Monday</p>
+<h1 class="h1 sm">The Signal.</h1>
+<p class="lede">Every Monday, one signal your business is sending you and what to do about it. Short, practical reads on marketing, digital and technology for small and growing businesses, each with a free tool you can use today.</p>
+<div class="ins-format"><span><b>The question</b> you're asking</span><span><b>The signal</b> behind it</span><span><b>The move</b> to make</span><span><b>A free tool</b> to use today</span></div>
 </section>
 <section class="wrap section tight-top">
 <div class="ins-list">
@@ -343,7 +343,7 @@ def build():
     # RSS feed
     items = "".join(f'''<item><title>{esc(a["title"])}</title><link>{SITE}/insights/{a["slug"]}/</link><guid>{SITE}/insights/{a["slug"]}/</guid><pubDate>{datetime.datetime.fromisoformat(a["date"]).strftime("%a, %d %b %Y 12:00:00 +0000")}</pubDate><description>{esc(a["answer"])}</description></item>''' for a in ARTICLES)
     open(os.path.join(ROOT, "insights", "feed.xml"), "w").write(f'''<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Parkland Insights: The Parkland Blog</title><link>{SITE}/insights/</link><description>Patterns worth knowing for small and growing businesses.</description><language>en-us</language>{items}</channel></rss>
+<rss version="2.0"><channel><title>The Signal: The Parkland Blog</title><link>{SITE}/insights/</link><description>Every Monday, one signal your business is sending you and what to do about it.</description><language>en-us</language>{items}</channel></rss>
 ''')
 
     # Sitemap

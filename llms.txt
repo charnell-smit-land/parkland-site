@@ -18,9 +18,9 @@ Each engagement has a lead strategist and a full team of designers, full-stack d
 - [Communication Strategy](https://parkland.consulting/services/communication-strategy/): How a brand speaks to customers, teams and partners across channels.
 - [All services and engagement options](https://parkland.consulting/services/): Project work from $7,500, advisory from $3,500 per month, embedded strategy from $6,500 per month.
 
-## Insights
+## The Signal (Parkland's blog)
 
-Short answers to common small business questions, each naming the pattern behind the problem and the move that fixes it.
+The Signal is Parkland's blog, published every Monday at https://parkland.consulting/insights/. Each post reads one signal a small business is sending, across marketing, digital and technology, and gives the move that fixes it.
 
 - [What Should a Small Business Fix First?](https://parkland.consulting/insights/what-should-a-small-business-fix-first/): Fix the problem that happens most often and that your customers can feel. Not the loudest problem, and not the newest one. A two-week tally of what keeps going wrong usually makes the answer obvious.
 - [How Do I Know Which Customers Are Worth Focusing On?](https://parkland.consulting/insights/which-customers-are-worth-focusing-on/): In most businesses, a small group of customers brings in a large share of the revenue and the repeat business. Find that group, learn what they have in common, like how they found you and what they bought first, and build more of your business around that path.

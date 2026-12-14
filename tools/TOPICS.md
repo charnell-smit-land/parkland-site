@@ -1,4 +1,4 @@
-# Insights Topic Queue
+# The Signal Topic Queue (Parkland blog)
 
 Take the first unchecked topic each week, then check it off. Charnell can reorder or add topics anytime.
 

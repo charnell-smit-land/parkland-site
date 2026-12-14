@@ -1,4 +1,9 @@
-# Parkland Voice Guide (for every Insights post)
+# Parkland Voice Guide (for every post in The Signal, the Parkland blog)
+
+## The Lens (Charnell, Dec 14)
+- The blog is called The Signal. Every post reads a signal the business is already sending (in its customers, numbers, tools, reviews or team) and says what it means and what to do.
+- Mix it up week to week across marketing, digital and technology, with customers, data and operations seen through those. Charnell does not want to be an expert in everything: stay in marketing, digital and tech, always through the lens of signals.
+- No visible category labels. The signal is the theme.
 
 Write like Charnell talking to a small business owner across the table: warm, direct, real.
 

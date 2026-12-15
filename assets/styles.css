@@ -478,3 +478,15 @@ p { margin: 0; }
 .fit:first-child { border-top-color: var(--teal); }
 .service-row .example, .detail .example { border-left: 4px solid var(--accent); }
 .service-row .eyebrow { display: inline-block; align-self: flex-start; background: var(--night); color: var(--accent); border-radius: 999px; padding: 4px 12px; font-size: 12px; }
+
+/* Back to top button */
+.to-top { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: calc(16px + env(safe-area-inset-bottom)); width: 52px; height: 52px; padding: 0; border: 0; border-radius: 50%; background: var(--ink); cursor: pointer; z-index: 50; box-shadow: 0 0 0 2px #fff, 0 6px 18px rgba(17,20,22,.25); opacity: 0; visibility: hidden; transform: translateY(12px) scale(.9); transition: opacity .25s ease, transform .25s ease, visibility .25s; }
+.to-top.show { opacity: 1; visibility: visible; transform: none; }
+.to-top svg { width: 52px; height: 52px; display: block; }
+.to-top .ring-bg { fill: none; stroke: rgba(255,255,255,.14); stroke-width: 3; }
+.to-top .ring { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; transform: rotate(-90deg); transform-origin: 26px 26px; transition: stroke-dashoffset .1s linear; }
+.to-top .arrow { fill: none; stroke: var(--accent); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s ease; }
+.to-top:hover .arrow, .to-top:focus-visible .arrow { transform: translateY(-2px); }
+.to-top:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (min-width: 900px) { .to-top { right: 28px; bottom: 28px; } }
+@media (prefers-reduced-motion: reduce) { .to-top, .to-top .ring, .to-top .arrow { transition: none; } }

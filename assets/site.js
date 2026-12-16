@@ -22,11 +22,15 @@
   }
   window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
   window.addEventListener("resize", update);
-  btn.addEventListener("click", function () {
+  btn.addEventListener("click", function (e) {
     var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
-    var skip = document.querySelector(".skip") || document.querySelector("a");
-    if (skip) skip.focus({ preventScroll: true });
+    btn.blur();
+    /* Keyboard users only: move focus to the top of the page without showing anything */
+    if (e.detail === 0) {
+      var main = document.getElementById("main");
+      if (main) { main.setAttribute("tabindex", "-1"); main.style.outline = "none"; main.focus({ preventScroll: true }); }
+    }
   });
   update();
 })();

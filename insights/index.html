@@ -161,6 +161,6 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"){document.qu
 <script>
 (function(){document.querySelectorAll("[data-clamp] > div > p:last-child").forEach(function(p,i){p.classList.add("clamp");if(p.scrollHeight<=p.clientHeight+2){p.classList.remove("clamp");return;}p.id=p.id||("tl-"+i);var b=document.createElement("button");b.type="button";b.className="more";b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls",p.id);b.textContent="See more";b.addEventListener("click",function(){var o=p.classList.toggle("clamp");b.setAttribute("aria-expanded",o?"false":"true");b.textContent=o?"See more":"See less";});p.after(b);});})();
 </script>
-<script src="/assets/site.js?v=888275bd" defer></script>
+<script src="/assets/site.js?v=5105c200" defer></script>
 </body>
 </html>

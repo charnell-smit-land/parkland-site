@@ -331,6 +331,6 @@ document.querySelectorAll(".sub-toggle").forEach(function(t){var item=t.closest(
 document.addEventListener("click",function(e){document.querySelectorAll(".has-sub.sub-open").forEach(function(i){if(!i.contains(e.target)){i.classList.remove("sub-open");i.querySelector(".sub-toggle").setAttribute("aria-expanded","false");}});});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"){document.querySelectorAll(".has-sub.sub-open").forEach(function(i){i.classList.remove("sub-open");var t=i.querySelector(".sub-toggle");t.setAttribute("aria-expanded","false");t.focus();});}});})();
 </script>
-<script src="/assets/site.js?v=888275bd" defer></script>
+<script src="/assets/site.js?v=5105c200" defer></script>
 </body>
 </html>

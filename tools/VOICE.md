@@ -7,10 +7,10 @@
 ## Signals Language (Charnell, Dec 16)
 - Parkland's model runs Signal, Pattern, Move, Insight. Signals are the small movements in your data that show what's happening now, early enough to act on. Insights explain what already happened. Never use "insights" to mean signals.
 
-## The Lens (Charnell, Dec 14)
-- The blog is called The Signal. Every post reads a signal the business is already sending (in its customers, numbers, tools, reviews or team) and says what it means and what to do.
-- Mix it up week to week across marketing, digital and technology, with customers, data and operations seen through those. Charnell does not want to be an expert in everything: stay in marketing, digital and tech, always through the lens of signals.
-- No visible category labels. The signal is the theme.
+## The Lens (Charnell, Dec 14, updated Dec 16)
+- The blog is called The Signal. Posts are informed by signals: something we're seeing in the business world, or something we noticed while working with a client, and how we'd handle it. They are not limited to one signal each, and the blog's description never promises that.
+- Cover what matters for growing and scaling a business: timely, relevant topics from the business world and lessons from client work (always anonymized). Mix it up week to week across marketing, digital and technology, with customers, data and operations seen through those. Charnell does not want to be an expert in everything, so stay in marketing, digital and tech.
+- No visible category labels.
 
 Write like Charnell talking to a small business owner across the table: warm, direct, real.
 

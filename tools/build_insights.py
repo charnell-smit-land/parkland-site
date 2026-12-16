@@ -310,16 +310,16 @@ def build():
 </article>''' for i, a in enumerate(ARTICLES))
     url = SITE + "/insights/"
     schema = [{"@context": "https://schema.org", "@type": "Blog", "name": "The Signal: The Parkland Blog", "url": url,
-               "description": "Every Monday, one signal your business is sending you and what to do about it. Short, practical reads on marketing, digital and technology for small and growing businesses, each with a free tool you can use today.",
+               "description": "Practical reads for leaders of small and growing businesses, every Monday. Each post starts from something we're seeing, in the business world or alongside our clients, and turns it into moves you can make on growth, scaling, marketing, digital and technology. Most come with a free tool you can use today.",
                "publisher": org,
                "blogPost": [{"@type": "BlogPosting", "headline": a["title"], "url": f"{SITE}/insights/{a['slug']}/", "datePublished": a["date"]} for a in ARTICLES]}]
     page = head("The Signal: The Parkland Blog | Parkland Consulting Group",
-                "Every Monday, one signal your business is sending you and what to do about it. Practical reads on marketing, digital and technology for small businesses.",
+                "Practical reads on growth, scaling, marketing, digital and technology for leaders of small and growing businesses, drawn from what we see in business and with our clients. New every Monday.",
                 url, css, "website", schema) + header + f'''<main id="main">
 <section class="wrap page-hero stack-lg" style="padding-bottom:48px">
 <p class="eyebrow">The Parkland Blog · New Every Monday</p>
 <h1 class="h1 sm">The Signal.</h1>
-<p class="lede">Every Monday, one signal your business is sending you and what to do about it. Short, practical reads on marketing, digital and technology for small and growing businesses, each with a free tool you can use today.</p>
+<p class="lede">Practical reads for leaders of small and growing businesses, every Monday. Each post starts from something we're seeing, in the business world or alongside our clients, and turns it into moves you can make on growth, scaling, marketing, digital and technology. Most come with a free tool you can use today.</p>
 <div class="ins-format"><span><b>The question</b> you're asking</span><span><b>The signal</b> behind it</span><span><b>The move</b> to make</span><span><b>A free tool</b> to use today</span></div>
 </section>
 <section class="wrap section tight-top">
@@ -343,7 +343,7 @@ def build():
     # RSS feed
     items = "".join(f'''<item><title>{esc(a["title"])}</title><link>{SITE}/insights/{a["slug"]}/</link><guid>{SITE}/insights/{a["slug"]}/</guid><pubDate>{datetime.datetime.fromisoformat(a["date"]).strftime("%a, %d %b %Y 12:00:00 +0000")}</pubDate><description>{esc(a["answer"])}</description></item>''' for a in ARTICLES)
     open(os.path.join(ROOT, "insights", "feed.xml"), "w").write(f'''<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>The Signal: The Parkland Blog</title><link>{SITE}/insights/</link><description>Every Monday, one signal your business is sending you and what to do about it.</description><language>en-us</language>{items}</channel></rss>
+<rss version="2.0"><channel><title>The Signal: The Parkland Blog</title><link>{SITE}/insights/</link><description>Practical reads on growth, scaling, marketing, digital and technology for leaders of small and growing businesses, drawn from what we see in business and with our clients. New every Monday.</description><language>en-us</language>{items}</channel></rss>
 ''')
 
     # Sitemap

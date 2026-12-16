@@ -20,7 +20,7 @@ Each engagement has a lead strategist and a full team of designers, full-stack d
 
 ## The Signal (Parkland's blog)
 
-The Signal is Parkland's blog, published every Monday at https://parkland.consulting/insights/. Each post reads one signal a small business is sending, across marketing, digital and technology, and gives the move that fixes it.
+The Signal is Parkland's blog, published every Monday at https://parkland.consulting/insights/. Each post starts from something Parkland is seeing in the business world or with its clients and turns it into practical moves on growth, scaling, marketing, digital and technology for leaders of small and growing businesses.
 
 - [What Should a Small Business Fix First?](https://parkland.consulting/insights/what-should-a-small-business-fix-first/): Fix the problem that happens most often and that your customers can feel. Not the loudest problem, and not the newest one. A two-week tally of what keeps going wrong usually makes the answer obvious.
 - [How Do I Know Which Customers Are Worth Focusing On?](https://parkland.consulting/insights/which-customers-are-worth-focusing-on/): In most businesses, a small group of customers brings in a large share of the revenue and the repeat business. Find that group, learn what they have in common, like how they found you and what they bought first, and build more of your business around that path.

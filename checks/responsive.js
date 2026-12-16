@@ -5,7 +5,7 @@
 // Then runs the accessibility check (checks/a11y.js) on the same pages.
 const { chromium } = require('playwright');
 const pages = ['/', '/services/', '/services/pattern-audit/', '/services/growth-strategy/',
-  '/services/scale-strategy/', '/services/communication-strategy/', '/about/', '/insights/', '/insights/how-do-i-keep-my-ads-working/', '/insights/how-much-should-a-small-business-spend-on-ads/', '/insights/how-do-i-know-if-my-marketing-is-working/', '/insights/what-should-a-small-business-fix-first/', '/insights/which-customers-are-worth-focusing-on/', '/insights/why-are-sales-flat-when-traffic-is-up/', '/book/', '/thanks/', '/support/', '/terms/', '/privacy/', '/refund-policy/', '/accessibility/', '/404.html'];
+  '/services/scale-strategy/', '/services/communication-strategy/', '/about/', '/insights/', '/insights/how-do-i-keep-my-business-steady-through-the-holiday-slowdown/', '/insights/how-do-i-keep-my-ads-working/', '/insights/how-much-should-a-small-business-spend-on-ads/', '/insights/how-do-i-know-if-my-marketing-is-working/', '/insights/what-should-a-small-business-fix-first/', '/insights/which-customers-are-worth-focusing-on/', '/insights/why-are-sales-flat-when-traffic-is-up/', '/book/', '/thanks/', '/support/', '/terms/', '/privacy/', '/refund-policy/', '/accessibility/', '/404.html'];
 const widths = [320, 360, 390, 430, 768, 1024, 1280, 1440, 1920];
 (async () => {
   const browser = await chromium.launch();

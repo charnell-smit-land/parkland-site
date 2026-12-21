@@ -14,7 +14,7 @@ Take the first unchecked topic each week, then check it off. Charnell can reorde
   - Core idea: do not set it and forget it. More money is not the automatic answer either way: do not keep adding money to an ad that has stopped working, and do not keep adding money to one just because it is working.
   - Cover: checking results on a regular rhythm, refreshing an ad when results slip, and running a mix of ad types (short videos, photos, simple offers) to see what people respond to.
   - No invented "ideal run time." There is no single right number; say to watch the results and change the ad when they slip.
-- [ ] How Do I Keep My Business Steady Through the Holiday Slowdown?
+- [x] How Do I Keep My Business Steady Through the Holiday Slowdown?
   - Publishes Monday, December 21 (Charnell, Dec 9). The holiday post and the last post of the year. The blog is off December 28 and back Monday, January 4.
   - Open with warm holiday wishes: "Happy Holidays." Use that wording only. No "Merry Christmas" and no "Happy New Year" in this post (Charnell, Dec 11): Happy New Year is saved for the January 4 post.
   - Angle: help small business owners carry their business through the rest of the year, when things usually go quiet. Practical and calm, not a sales push.
@@ -38,6 +38,7 @@ Take the first unchecked topic each week, then check it off. Charnell can reorde
 - [ ] When Is the Right Time to Hire a Business Consultant?
 
 ## Published
+- 2026-12-21: How Do I Keep My Business Steady Through the Holiday Slowdown?
 - 2026-12-14: How Do I Keep My Ads Working After They Launch?
 - 2026-12-07: How Much Should a Small Business Spend on Ads?
 - 2026-11-30: How Do I Know If My Marketing Is Actually Working?

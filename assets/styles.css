@@ -212,7 +212,7 @@ p { margin: 0; }
 
 .price-sub { margin-top: -6px; font-size: 13px; line-height: 1.4; color: #6B7178; }
 .price-sub.on-dark { margin-top: -10px; color: #8E959C; }
-.price-big { font-family: var(--display); font-weight: 700; font-size: 48px; line-height: 1; }
+.price-big { font-family: var(--display); font-weight: 700; font-size: 36px; line-height: 1.1; white-space: nowrap; }
 .price-notes { display: flex; flex-direction: column; gap: 10px; color: var(--night-text); }
 
 /* Pattern examples */
@@ -521,3 +521,13 @@ p { margin: 0; }
 .to-top:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 @media (min-width: 900px) { .to-top { right: 28px; bottom: 28px; } }
 @media (prefers-reduced-motion: reduce) { .to-top, .to-top .ring, .to-top .arrow { transition: none; } }
+
+/* Phones: keep short labels on one line */
+@media (max-width: 600px) {
+  .dark-panel { padding: 24px; }
+  .price-big { font-size: clamp(26px, 8vw, 32px); }
+  .price-notes { font-size: 15px; }
+  .dark-card { padding: 22px; }
+  .dark-card .foot { font-size: 15px; }
+  .service-row .meta h2 { font-size: clamp(24px, 6.9vw, 32px); }
+}

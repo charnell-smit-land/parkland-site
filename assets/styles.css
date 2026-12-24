@@ -531,3 +531,10 @@ p { margin: 0; }
   .dark-card .foot { font-size: 15px; }
   .service-row .meta h2 { font-size: clamp(24px, 6.9vw, 32px); }
 }
+
+/* Titles and short labels: no single word left alone on the last line */
+h1, h2, h3, summary, .eyebrow, .panel-label, .price, .price-sub, .foot, .roster strong { text-wrap: balance; }
+.cols > .head .h2.sm { font-size: clamp(30px, 3.5vw, 46px); }
+.step .h3 { font-size: 21px; }
+@media (max-width: 600px) { .dark-card .h3 { font-size: 21px; } }
+@media (max-width: 600px) { .h1.sm { font-size: 36px; } }

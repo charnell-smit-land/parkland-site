@@ -182,7 +182,10 @@ p { margin: 0; }
 /* Service rows */
 .service-row { border-top: 1px solid var(--line-2); padding: 48px 0; display: flex; flex-wrap: wrap; gap: 32px 56px; }
 .service-row:last-child { border-bottom: 1px solid var(--line-2); }
-.service-row .meta { flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+.service-row .meta { flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.service-row .meta .eyebrow { margin-bottom: 4px; }
+.service-row .meta .price-sub { margin-top: -4px; }
+.service-row .meta .text-link { margin-top: -4px; }
 .service-row .meta h2 { font-size: 36px; line-height: 1.1; letter-spacing: -0.015em; }
 .service-row .price { font-weight: 600; font-size: 17px; }
 .service-row .detail { flex: 2 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }

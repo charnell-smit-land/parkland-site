@@ -1,5 +1,11 @@
 # Parkland Voice Guide (for every post in The Signal, the Parkland blog)
 
+## Products and Services Balance (Charnell, Dec 24)
+- Parkland is for businesses that sell products, services or both. Copy must never read as restaurant or retail.
+- Say "customers and clients" or "the people you serve," not "customers" alone every time. Say sales, signed work, buy or book; never orders, online ordering, checkout or rewards. Say people who come back, renew or refer, not repeat orders or repeat customers. Say first purchase or first project.
+- Every set of examples pairs a product business with a service business (an online store and an accounting firm, a salon and a software company), with the service example first about half the time.
+- Restaurant brands are credentials, never the example of choice.
+
 ## Capitalization (Charnell, Dec 16)
 - Capitalize after a label. In any "Label: description" item (steps, lists, cards, bold lead-ins), the description starts with a capital letter: "Signal: What's happening now," never "Signal: what's happening now." A lowercase start there reads as AI-written.
 - A colon in the middle of a normal sentence that introduces a list or clause stays lowercase.

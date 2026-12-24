@@ -541,12 +541,13 @@ h1, h2, h3, summary, .eyebrow, .panel-label, .price, .price-sub, .foot, .roster 
 
 /* Numbered steps on phones: compact rows, number beside the title */
 @media (max-width: 600px) {
-  .steps:has(.step-num) { gap: 0 !important; }
-  .steps .step:has(.step-num) { display: grid; grid-template-columns: 36px 1fr; column-gap: 16px; row-gap: 4px; align-items: start; padding: 20px 0; border-top-width: 1px; }
-  .steps .step:has(.step-num):last-child { padding-bottom: 0; }
-  .steps .step:has(.step-num) .step-num { grid-row: 1 / span 2; width: 36px; height: 36px; font-size: 15px; }
-  .steps .step:has(.step-num) h3 { font-size: 20px !important; line-height: 1.2; margin: 0; align-self: center; min-height: 36px; display: flex; align-items: center; }
-  .steps .step:has(.step-num) p { margin: 0; font-size: 16px; line-height: 1.55; }
-  .teal-band .steps .step:has(.step-num) { border-top-color: rgba(200, 240, 75, .35); }
-  .teal-band .steps .step:has(.step-num):first-child { border-top-color: var(--accent); }
+  .steps:has(> .step > .step-num, > .step > .num) { gap: 0 !important; }
+  .steps .step:has(> .step-num, > .num) { display: grid; grid-template-columns: 36px 1fr; column-gap: 16px; row-gap: 4px; align-items: start; padding: 20px 0; border-top-width: 1px; }
+  .steps .step:has(> .step-num, > .num):last-child { padding-bottom: 0; }
+  .steps .step > .step-num, .teal-band .steps .step > .num { grid-row: 1 / span 2; width: 36px; height: 36px; font-size: 15px; }
+  .steps .step > .num { grid-row: 1 / span 2; min-height: 36px; display: flex; align-items: center; justify-content: center; }
+  .steps .step:has(> .step-num, > .num) > h3 { font-size: 20px !important; line-height: 1.2; margin: 0; min-height: 36px; display: flex; align-items: center; }
+  .steps .step:has(> .step-num, > .num) > p { margin: 0; font-size: 16px; line-height: 1.55; }
+  .teal-band .steps .step:has(> .step-num, > .num) { border-top-color: rgba(200, 240, 75, .35); }
+  .teal-band .steps .step:has(> .step-num, > .num):first-child { border-top-color: var(--accent); }
 }

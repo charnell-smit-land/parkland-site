@@ -306,7 +306,7 @@ def build():
 <div class="cta">
 <div class="main">
 <h2>This Post Read One Signal. A Pattern Audit Reads All of Them.</h2>
-<p>A Pattern Audit reads the signals across your sales, website, marketing and operations and gives you a ranked, 90-day plan. Investment starting from $3,000.</p>
+<p>A Pattern Audit reads the signals across your sales, website, marketing and operations and gives you a ranked, 90-day plan. Your investment is shared on a free strategy call.</p>
 </div>
 <div class="btn-row"><a class="btn btn-dark" href="/services/pattern-audit/">See the Pattern Audit</a><a class="btn btn-ghost" href="/book/">Book a Call</a></div>
 </div>

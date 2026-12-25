@@ -539,15 +539,16 @@ h1, h2, h3, summary, .eyebrow, .panel-label, .price, .price-sub, .foot, .roster 
 @media (max-width: 600px) { .dark-card .h3 { font-size: 21px; } }
 @media (max-width: 600px) { .h1.sm { font-size: 36px; } }
 
-/* Numbered steps on phones: compact rows, number beside the title */
+/* Steps on phones: soft cards instead of divider lines; numbered steps keep the number beside the title */
 @media (max-width: 600px) {
-  .steps:has(> .step > .step-num, > .step > .num) { gap: 0 !important; }
-  .steps .step:has(> .step-num, > .num) { display: grid; grid-template-columns: 36px 1fr; column-gap: 16px; row-gap: 4px; align-items: start; padding: 20px 0; border-top-width: 1px; }
-  .steps .step:has(> .step-num, > .num):last-child { padding-bottom: 0; }
+  .steps, .grid:has(> .step) { gap: 12px !important; }
+  .step { border-top: 0 !important; background: var(--mist); border-radius: 16px; padding: 20px; gap: 8px; }
+  .mist .step { background: #fff; }
+  .teal-band .step, .dark-block .step { background: rgba(255, 255, 255, .07); }
+  .steps .step:has(> .step-num, > .num) { display: grid; grid-template-columns: 36px 1fr; column-gap: 14px; row-gap: 4px; align-items: start; }
   .steps .step > .step-num, .teal-band .steps .step > .num { grid-row: 1 / span 2; width: 36px; height: 36px; font-size: 15px; }
   .steps .step > .num { grid-row: 1 / span 2; min-height: 36px; display: flex; align-items: center; justify-content: center; }
   .steps .step:has(> .step-num, > .num) > h3 { font-size: 20px !important; line-height: 1.2; margin: 0; min-height: 36px; display: flex; align-items: center; }
-  .steps .step:has(> .step-num, > .num) > p { margin: 0; font-size: 16px; line-height: 1.55; }
-  .teal-band .steps .step:has(> .step-num, > .num) { border-top-color: rgba(200, 240, 75, .35); }
-  .teal-band .steps .step:has(> .step-num, > .num):first-child { border-top-color: var(--accent); }
+  .step > h2, .step > h3 { margin: 0; }
+  .step > p { margin: 0; font-size: 16px; line-height: 1.55; }
 }

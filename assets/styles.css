@@ -563,3 +563,17 @@ h1, h2, h3, summary, .eyebrow, .panel-label, .price, .price-sub, .foot, .roster 
 /* One-line founder credit under testimonials (home) */
 .words-founder { margin: 0; color: var(--ink-2); font-size: 16px; line-height: 1.6; text-wrap: balance; }
 .words-founder a { color: var(--teal); font-weight: 600; white-space: nowrap; }
+
+/* About: firm first, founder section (Dec 30) */
+.about-facts { flex: 1 1 320px; max-width: 420px; min-width: 0; background: var(--night); color: #fff; border-radius: 24px; padding: clamp(24px, 3vw, 36px); display: flex; flex-direction: column; gap: 24px; }
+.about-facts .stat .num { font-size: clamp(32px, 3.4vw, 44px); }
+.how-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 720px) { .how-grid { grid-template-columns: 1fr; } }
+.founder-row { align-items: center; }
+.founder-row .main { gap: 20px; }
+.founder-sub { font-size: clamp(26px, 2.6vw, 34px); line-height: 1.1; }
+@media (max-width: 860px) { .about-facts { max-width: none; } }
+.timeline h4 { margin: 0; font-family: var(--display); font-weight: 700; letter-spacing: -0.02em; }
+.h1.hero-car { font-size: clamp(36px, 5.2vw, 66px); text-wrap: balance; }
+.brush { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 24' preserveAspectRatio='none'%3E%3Cpath fill='%23C8F04B' d='M5 9C48 5 96 7 150 5s104 1 146-1l-5 7 7 5c-40 3-92 4-146 5S50 21 4 23l7-7-6-7z'/%3E%3Cpath fill='%23C8F04B' d='M30 3c50-2 100-1 140 0-40 2-90 2-140 0zM120 23c50 0 100 0 150-1-50 3-100 3-150 1z'/%3E%3C/svg%3E") center 100% / 100% .62em no-repeat; padding: 0 .12em; margin: 0 -.06em; color: var(--ink); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.hero .lede { text-wrap: pretty; }

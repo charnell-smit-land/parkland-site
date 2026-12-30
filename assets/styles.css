@@ -552,3 +552,7 @@ h1, h2, h3, summary, .eyebrow, .panel-label, .price, .price-sub, .foot, .roster 
   .step > h2, .step > h3 { margin: 0; }
   .step > p { margin: 0; font-size: 16px; line-height: 1.55; }
 }
+
+/* One-line founder credit under testimonials (home) */
+.words-founder { margin: 0; color: var(--ink-2); font-size: 16px; line-height: 1.6; text-wrap: balance; }
+.words-founder a { color: var(--teal); font-weight: 600; white-space: nowrap; }

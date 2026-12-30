@@ -12,6 +12,20 @@ SITE = "https://parkland.consulting"
 TEMPLATE_SRC = os.path.join(ROOT, "about", "index.html")
 
 FIGURES = {
+"roadmap": '''<svg viewBox="0 0 440 304" role="img" aria-labelledby="fig-t" xmlns="http://www.w3.org/2000/svg">
+<title id="fig-t">From last year's numbers to this year's plan: read what repeated in last year's signals, pick three priorities with one number each, and check in on the same day every month. Data informs every move.</title>
+<text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="14" fill="#5A6068">LAST YEAR'S NUMBERS</text>
+<rect x="0" y="36" width="440" height="72" rx="12" fill="#F2F4F4"/>
+<text x="18" y="66" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="21" fill="#121417">1. Read What Repeated</text>
+<text x="18" y="92" font-family="IBM Plex Mono, monospace" font-size="14" fill="#0B5D5B">THE GOOD AND THE MISSES</text>
+<rect x="0" y="120" width="440" height="72" rx="12" fill="#F2F4F4"/>
+<text x="18" y="150" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="21" fill="#121417">2. Pick Three Priorities</text>
+<text x="18" y="176" font-family="IBM Plex Mono, monospace" font-size="14" fill="#0B5D5B">ONE NUMBER TO WATCH EACH</text>
+<rect x="0" y="204" width="440" height="72" rx="12" fill="#111416"/>
+<text x="18" y="234" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="21" fill="#FFFFFF">3. Check In Every Month</text>
+<text x="18" y="260" font-family="IBM Plex Mono, monospace" font-size="14" fill="#C8F04B">SAME DAY, ADJUST AS YOU GO</text>
+<text x="0" y="300" font-family="IBM Plex Mono, monospace" font-size="14" fill="#5A6068">THIS YEAR'S PLAN →</text>
+</svg>''',
 "quiet": '''<svg viewBox="0 0 440 304" role="img" aria-labelledby="fig-t" xmlns="http://www.w3.org/2000/svg">
 <title id="fig-t">Three things to do in the quiet weeks: stay in touch with a warm note and no sales pitch, protect your cash by mapping six weeks, and look back at what repeated this year. Then January starts strong.</title>
 <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="14" fill="#5A6068">THE QUIET WEEKS</text>

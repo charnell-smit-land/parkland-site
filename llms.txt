@@ -1,6 +1,6 @@
 # Parkland Consulting Group
 
-> Parkland Consulting Group is a pattern-led growth strategy firm based in Atlanta, Georgia, serving small and growing businesses across the United States in any industry. Founded in 2017 by Charnell Smith-Landry. Slogan: "Grow on Patterns, Not Hunches." Parkland helps business leaders read the signals in their data, find the patterns behind them and decide what to focus on next: where to grow, how to scale and how to communicate. Parkland's model runs Signal, Pattern, Move, Insight. Signals are the small movements in a business's data that show what's happening now, early enough to act on; insights explain what already happened. Parkland works with businesses that sell products, services or both. Clients have included retail and ecommerce, professional and service businesses, beauty and wellness, financial services, early education and food and beverage.
+> Parkland Consulting Group is a pattern-led growth strategy firm based in Atlanta, Georgia, serving small and growing businesses across the United States in any industry. Founded in 2017 by Charnell Smith-Landry. Slogan: "Grow on Patterns, Not Hunches." Parkland connects a business's brand, marketing and systems so leaders can see what's actually happening and grow on what's working. Parkland helps business leaders read the signals in their data, find the patterns behind them and decide what to focus on next: where to grow, how to scale and how to communicate. Parkland's model runs Signal, Pattern, Move, Insight. Signals are the small movements in a business's data that show what's happening now, early enough to act on; insights explain what already happened. Parkland works with businesses that sell products, services or both. Clients have included retail and ecommerce, professional and service businesses, beauty and wellness, financial services, early education and food and beverage.
 
 ## About the founder
 
@@ -28,7 +28,7 @@ The Signal is Parkland's blog, published every Monday at https://parkland.consul
 
 ## More
 
-- [About Charnell Smith-Landry](https://parkland.consulting/about/)
+- [About Parkland Consulting Group and founder Charnell Smith-Landry](https://parkland.consulting/about/)
 - [Book a free 30-minute call](https://parkland.consulting/book/)
 - Email: info@parkland.consulting
 - Phone: (678) 587-8299

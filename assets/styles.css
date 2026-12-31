@@ -660,3 +660,8 @@ h1, h2, h3, summary, .eyebrow, .panel-label, .price, .price-sub, .foot, .roster 
   .connect li::before { position: absolute; left: 0; top: 14px; margin: 0; }
 }
 @media (max-width: 760px) { .hero-night .hero { padding-top: 40px; } }
+/* Five-step "How It Actually Goes" row */
+.teal-band .wrap ol.steps.steps-five { grid-template-columns: repeat(5, minmax(0, 1fr)) !important; gap: 28px; }
+.steps-five .step h3 { font-size: 22px; line-height: 1.15; }
+@media (max-width: 1100px) { .teal-band .wrap ol.steps.steps-five { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; } }
+@media (max-width: 600px) { .teal-band .wrap ol.steps.steps-five { grid-template-columns: 1fr !important; } }

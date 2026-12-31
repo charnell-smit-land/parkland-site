@@ -36,4 +36,4 @@ Write like Charnell talking to a small business owner across the table: warm, di
 - Avoid AI tells: no "In today's fast-paced world," no "Let's dive in," no "game-changer," no "unlock," no "leverage," no "It's not just X, it's Y," no rhetorical question chains, no tidy triplets everywhere.
 - Every post follows the shape: The Short Answer, a simple graphic, a body with one example, The Move (three steps), a Pattern Kit (free tool, template or tip), a Pattern Check (three questions) and a Pattern Card (question, pattern, move).
 - Author is Parkland Consulting Group, never a person.
-- Link the most relevant service page and the Pattern Audit naturally, once each.
+- Link the most relevant service page and Under the Hood (/services/under-the-hood/) naturally, once each. Check Engine (/check-engine/, $495) can be mentioned as the easy first step. The Pattern Audit was renamed Under the Hood on Dec 31, 2026; never use the old name.

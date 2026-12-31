@@ -305,10 +305,10 @@ def build():
 <section class="wrap cta-wrap">
 <div class="cta">
 <div class="main">
-<h2>This Post Read One Signal. A Pattern Audit Reads All of Them.</h2>
-<p>A Pattern Audit reads the signals across your sales, website, marketing and operations and gives you a ranked, 90-day plan. Your investment is shared on a free strategy call.</p>
+<h2>This Post Read One Signal. Under the Hood Reads All of Them.</h2>
+<p>Under the Hood reads the signals across your sales, website, marketing and operations and gives you a ranked, 90-day plan. Your investment is shared on a free strategy call.</p>
 </div>
-<div class="btn-row"><a class="btn btn-dark" href="/services/pattern-audit/">See the Pattern Audit</a><a class="btn btn-ghost" href="/book/">Book a Call</a></div>
+<div class="btn-row"><a class="btn btn-dark" href="/services/under-the-hood/">See Under the Hood</a><a class="btn btn-ghost" href="/book/">Book a Call</a></div>
 </div>
 </section>
 </main>''' + footer

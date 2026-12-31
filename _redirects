@@ -11,6 +11,12 @@
 /home           /            301
 /home/          /            301
 
+# Pattern Audit renamed to Under the Hood (Dec 31, 2026)
+/services/pattern-audit    /services/under-the-hood/   301
+/services/pattern-audit/   /services/under-the-hood/   301
+/under-the-hood   /services/under-the-hood/   301
+/under-the-hood/  /services/under-the-hood/   301
+
 # Client Login: Stripe customer portal
 /clients        https://billing.stripe.com/p/login/cNi00idru6da5xH7KC9R600   302
 /clients/       https://billing.stripe.com/p/login/cNi00idru6da5xH7KC9R600   302

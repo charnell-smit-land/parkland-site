@@ -3,7 +3,7 @@
 ## Conversational Voice (Charnell, Dec 30)
 - Everything from Parkland (website, blog, articles, emails, posts) reads like Charnell talking to the person across the table. The reader should be able to hear her saying it.
 - Direct and conversational. Never cute or fluffy, never corporate.
-- Every piece carries at least one memorable line people could repeat, the kind of phrase she's known for ("Grow on Patterns, Not Hunches," "A plan your team can't run on Monday morning isn't finished yet," "You can't read signals from systems that disagree"). One or two strong lines, not a page of slogans.
+- Every piece carries at least one memorable line people could repeat, the kind of phrase she's known for ("Collected isn't connected. We close the loop," "A plan your team can't run on Monday morning isn't finished yet," "You can't read signals from systems that disagree"). One or two strong lines, not a page of slogans.
 - No AI rhythm: don't repeat the same sentence shape back to back, don't stack parallel lines that start the same way ("Before you... Before you... Before you..."), don't default to lists of three, and don't end every paragraph on a punchy fragment. Vary sentence length the way people talk.
 
 ## Products and Services Balance (Charnell, Dec 24)

@@ -670,3 +670,14 @@ h1, h2, h3, summary, .eyebrow, .panel-label, .price, .price-sub, .foot, .roster 
 @media (max-width: 600px) { .service-row .ticks { grid-template-columns: 1fr; } }
 .service-row .ticks li:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .dark-block .dark-intro { color: var(--night-text); font-size: 17px; margin-top: 12px; max-width: 360px; }
+/* About: founder path as cards */
+.journey-band { display: grid; gap: 32px; }
+.journey { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.journey-card { background: var(--mist); border-radius: 16px; padding: 24px; border-top: 4px solid var(--accent); display: flex; flex-direction: column; gap: 8px; }
+.journey-card .when { font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal); }
+.journey-card h3 { font-size: 21px; line-height: 1.2; }
+.journey-card p:last-child { font-size: 16px; color: var(--ink-2); line-height: 1.6; }
+.journey-card:nth-child(4) { grid-column: span 1; }
+@media (min-width: 1025px) { .journey { grid-template-columns: repeat(6, minmax(0, 1fr)); } .journey-card { grid-column: span 2; } .journey-card:nth-child(4), .journey-card:nth-child(5) { grid-column: span 3; } }
+@media (max-width: 1024px) { .journey { grid-template-columns: repeat(2, minmax(0, 1fr)); } .journey-card:last-child { grid-column: 1 / -1; } }
+@media (max-width: 640px) { .journey { grid-template-columns: 1fr; } }

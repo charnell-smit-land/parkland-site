@@ -590,3 +590,5 @@ h1, h2, h3, summary, .eyebrow, .panel-label, .price, .price-sub, .foot, .roster 
 .dash-biz svg { display: block; height: 40px; }
 .dash-tiles li { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 @media (max-width: 400px) { .dash-tiles { gap: 8px; } .dash-tiles li { font-size: 13px; padding: 10px; } .dash-tiles li span { margin-right: 2px; } }
+.ce-fine { margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: #B9BEC4; }
+.ce-fine a { color: #C8F04B; }

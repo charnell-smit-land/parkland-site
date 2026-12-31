@@ -338,16 +338,16 @@ def build():
 </article>''' for i, a in enumerate(ARTICLES))
     url = SITE + "/insights/"
     schema = [{"@context": "https://schema.org", "@type": "Blog", "name": "The Signal: The Parkland Blog", "url": url,
-               "description": "Short, practical reads for leaders of small and growing businesses, every Monday, on growth, scaling, marketing, digital and technology. Each one starts with something we're seeing, out in the business world or alongside our clients, and turns it into a move you can actually make. Most come with a free tool you can use today.",
+               "description": "Short, practical reads for leaders of small and midsize brands, every Monday, on growth, scaling, marketing, digital and technology. Each one starts with something we're seeing, out in the business world or alongside our clients, and turns it into a move you can actually make. Most come with a free tool you can use today.",
                "publisher": org,
                "blogPost": [{"@type": "BlogPosting", "headline": a["title"], "url": f"{SITE}/insights/{a['slug']}/", "datePublished": a["date"]} for a in ARTICLES]}]
     page = head("The Signal: The Parkland Blog | Parkland Consulting Group",
-                "Practical reads on growth, scaling, marketing, digital and technology for leaders of small and growing businesses, drawn from what we see in business and with our clients. New every Monday.",
+                "Practical reads on growth, scaling, marketing, digital and technology for leaders of small and midsize brands, drawn from what we see in business and with our clients. New every Monday.",
                 url, css, "website", schema) + header + f'''<main id="main">
 <section class="wrap page-hero stack-lg" style="padding-bottom:48px">
 <p class="eyebrow">The Parkland Blog · New Every Monday</p>
 <h1 class="h1 sm">The Signal.</h1>
-<p class="lede">Short, practical reads for leaders of small and growing businesses, every Monday. Each one starts with something we're seeing, out in the business world or alongside our clients, and turns it into a move you can actually make. Most come with a free tool you can use&nbsp;today.</p>
+<p class="lede">Short, practical reads for leaders of small and midsize brands, every Monday. Each one starts with something we're seeing, out in the business world or alongside our clients, and turns it into a move you can actually make. Most come with a free tool you can use&nbsp;today.</p>
 <div class="ins-format"><span><b>The Question</b> You're Asking</span><span><b>The Signal</b> Behind It</span><span><b>The Move</b> to Make</span><span><b>A Free Tool</b> to Use Today</span></div>
 </section>
 <section class="wrap section tight-top">
@@ -371,7 +371,7 @@ def build():
     # RSS feed
     items = "".join(f'''<item><title>{esc(a["title"])}</title><link>{SITE}/insights/{a["slug"]}/</link><guid>{SITE}/insights/{a["slug"]}/</guid><pubDate>{datetime.datetime.fromisoformat(a["date"]).strftime("%a, %d %b %Y 12:00:00 +0000")}</pubDate><description>{esc(a["answer"])}</description></item>''' for a in ARTICLES)
     open(os.path.join(ROOT, "insights", "feed.xml"), "w").write(f'''<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>The Signal: The Parkland Blog</title><link>{SITE}/insights/</link><description>Practical reads on growth, scaling, marketing, digital and technology for leaders of small and growing businesses, drawn from what we see in business and with our clients. New every Monday.</description><language>en-us</language>{items}</channel></rss>
+<rss version="2.0"><channel><title>The Signal: The Parkland Blog</title><link>{SITE}/insights/</link><description>Practical reads on growth, scaling, marketing, digital and technology for leaders of small and midsize brands, drawn from what we see in business and with our clients. New every Monday.</description><language>en-us</language>{items}</channel></rss>
 ''')
 
     # Sitemap

@@ -117,7 +117,6 @@ p { margin: 0; }
   .nav a { font-size: 17px; }
   .has-sub { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0; }
   .sub-toggle { width: 44px; height: 44px; }
-  .subnav a[href="/services/pattern-audit/"] { display: none; }
   .subnav, .has-sub:hover .subnav, .has-sub:focus-within .subnav { display: none; position: static; width: 100%; min-width: 0; padding: 0 0 6px 16px; border: 0; border-radius: 0; box-shadow: none; background: none; }
   .has-sub.sub-open .subnav { display: flex; }
   .nav .subnav a { padding: 0; font-size: 16px; color: var(--ink-2); }
@@ -592,3 +591,12 @@ h1, h2, h3, summary, .eyebrow, .panel-label, .price, .price-sub, .foot, .roster 
 @media (max-width: 400px) { .dash-tiles { gap: 8px; } .dash-tiles li { font-size: 13px; padding: 10px; } .dash-tiles li span { margin-right: 2px; } }
 .ce-fine { margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: #B9BEC4; }
 .ce-fine a { color: #C8F04B; }
+
+/* Brand Audits menu: a text label that opens its submenu, with a short line under each item */
+.sub-toggle.sub-label { width: auto; gap: 4px; padding: 0 4px; font: inherit; font-weight: 500; color: var(--ink); }
+.nav .subnav .sub-desc { display: block; font-size: 13px; font-weight: 400; color: var(--gray, #5A6068); margin-top: 1px; }
+.nav .subnav a:has(.sub-desc) { flex-direction: column; align-items: flex-start; justify-content: center; }
+@media (max-width: 760px) {
+  .sub-toggle.sub-label { width: 100%; justify-content: space-between; min-height: 44px; padding: 0; font-size: 17px; }
+  .nav .subnav a:has(.sub-desc) { padding: 4px 0; }
+}

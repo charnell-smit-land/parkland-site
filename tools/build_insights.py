@@ -338,7 +338,7 @@ def build():
 </article>''' for i, a in enumerate(ARTICLES))
     url = SITE + "/insights/"
     schema = [{"@context": "https://schema.org", "@type": "Blog", "name": "The Signal: The Parkland Blog", "url": url,
-               "description": "Practical reads for leaders of small and growing businesses, every Monday. Each post starts from something we're seeing, in the business world or alongside our clients, and turns it into moves you can make on growth, scaling, marketing, digital and technology. Most come with a free tool you can use today.",
+               "description": "Short, practical reads for leaders of small and growing businesses, every Monday, on growth, scaling, marketing, digital and technology. Each one starts with something we're seeing, out in the business world or alongside our clients, and turns it into a move you can actually make. Most come with a free tool you can use today.",
                "publisher": org,
                "blogPost": [{"@type": "BlogPosting", "headline": a["title"], "url": f"{SITE}/insights/{a['slug']}/", "datePublished": a["date"]} for a in ARTICLES]}]
     page = head("The Signal: The Parkland Blog | Parkland Consulting Group",
@@ -347,8 +347,8 @@ def build():
 <section class="wrap page-hero stack-lg" style="padding-bottom:48px">
 <p class="eyebrow">The Parkland Blog · New Every Monday</p>
 <h1 class="h1 sm">The Signal.</h1>
-<p class="lede">Practical reads for leaders of small and growing businesses, every Monday. Each post starts from something we're seeing, in the business world or alongside our clients, and turns it into moves you can make on growth, scaling, marketing, digital and technology. Most come with a free tool you can use today.</p>
-<div class="ins-format"><span><b>The question</b> you're asking</span><span><b>The signal</b> behind it</span><span><b>The move</b> to make</span><span><b>A free tool</b> to use today</span></div>
+<p class="lede">Short, practical reads for leaders of small and growing businesses, every Monday. Each one starts with something we're seeing, out in the business world or alongside our clients, and turns it into a move you can actually make. Most come with a free tool you can use&nbsp;today.</p>
+<div class="ins-format"><span><b>The Question</b> You're Asking</span><span><b>The Signal</b> Behind It</span><span><b>The Move</b> to Make</span><span><b>A Free Tool</b> to Use Today</span></div>
 </section>
 <section class="wrap section tight-top">
 <div class="ins-list">

@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Page Mockups | Parkland Consulting Group</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="We connect your brand, your marketing and your systems so you can see what's really happening and grow on what's actually working.">
+<meta name="msvalidate.01" content="DA7B2AD7B297D984DDDEC4AFF3BEB59A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Parkland Consulting Group">
+<meta property="og:title" content="Parkland Consulting Group | Small Business Growth Strategy">
+<meta property="og:description" content="A car can drive just fine and still be running wrong. So can a business. We connect your brand, your marketing and your systems.">
+<meta property="og:url" content="https://parkland.consulting/">
+<meta property="og:image" content="https://parkland.consulting/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Parkland Consulting Group. Grow on Patterns, Not Hunches. Founded by Charnell Smith-Landry.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/bricolage-grotesque.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/fonts/ibm-plex-sans.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/styles.css?v=db7d9d54">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="/" aria-label="Parkland Consulting Group home">
+<svg class="brand-mark" width="44" height="24" viewBox="0 0 44 24" aria-hidden="true"><circle cx="10" cy="12" r="9" fill="#121417" fill-opacity="0.12"/><circle cx="22" cy="12" r="9" fill="#121417" fill-opacity="0.35"/><circle cx="34" cy="12" r="9" fill="#121417"/><circle cx="34" cy="12" r="3.6" fill="#C8F04B"/></svg>
+<span class="brand-word"><span class="brand-name">PARKLAND</span><span class="brand-sub" aria-hidden="true"><span>C</span><span>O</span><span>N</span><span>S</span><span>U</span><span>L</span><span>T</span><span>I</span><span>N</span><span>G</span><span>&nbsp;</span><span>G</span><span>R</span><span>O</span><span>U</span><span>P</span></span></span>
+</a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav class="nav" id="site-nav" aria-label="Main">
+<div class="nav-item has-sub">
+<button class="sub-toggle sub-label" type="button" aria-expanded="false" aria-controls="subnav-audits">Brand Audits<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="subnav" id="subnav-audits">
+<a href="/check-engine/">Check Engine<span class="sub-desc">Snapshot Audit</span></a>
+<a href="/services/under-the-hood/">Under the Hood<span class="sub-desc">Full Audit</span></a>
+</div>
+</div>
+<div class="nav-item has-sub">
+<a href="/services/">Services</a>
+<button class="sub-toggle" type="button" aria-expanded="false" aria-controls="subnav-services" aria-label="Show services"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="subnav" id="subnav-services">
+<a href="/services/growth-strategy/">Growth Strategy</a>
+<a href="/services/scale-strategy/">Scale Strategy</a>
+<a href="/services/communication-strategy/">Communication Strategy</a>
+</div>
+</div>
+<a href="/insights/">Blog</a>
+<a href="/about/">About</a>
+<a class="btn btn-dark" href="/book/">Book a Call</a>
+</nav>
+</div>
+</header>
+
+<main id="main">
+<style>
+/* Mockups only: options for the home hero, "We're Not a Marketing Agency" and Common Questions */
+.mk-label { background: var(--accent); color: var(--night); font: 500 13px var(--mono); letter-spacing: .08em; text-transform: uppercase; padding: 10px 0; }
+.mk-label .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.mk-intro { padding-top: 40px; padding-bottom: 32px; }
+.mk-intro p { max-width: 680px; color: var(--ink-2); }
+.mk-jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.mk-jump a { font-size: 14px; padding: 6px 12px; border: 1px solid var(--line-2); border-radius: 999px; text-decoration: none; color: var(--ink); }
+.mk-gap { height: 40px; background: repeating-linear-gradient(45deg, #fff 0 10px, var(--mist) 10px 20px); }
+
+/* Shared: the dashboard panel, reused */
+.mk-dash { background: var(--night); color: #fff; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 16px; }
+.mk-dash p.cap { font-size: 17px; line-height: 1.5; margin: 0; }
+
+/* Shared: the three connected pieces */
+.mk-connect { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; position: relative; }
+.mk-connect li { list-style: none; position: relative; padding: 22px 24px 22px 0; }
+.mk-connect li::before { content: ""; display: block; width: 14px; height: 14px; border-radius: 999px; background: var(--accent); box-shadow: 0 0 0 5px rgba(200,240,75,.25); margin-bottom: 14px; position: relative; z-index: 1; }
+.mk-connect::before { content: ""; position: absolute; top: 29px; left: 7px; right: 33%; height: 2px; background: var(--accent); }
+.mk-connect strong { display: block; font: 700 20px var(--display); letter-spacing: -.01em; }
+.mk-connect span { display: block; font-size: 15px; margin-top: 4px; }
+.mk-connect { margin: 0; padding: 0; }
+
+/* HERO A: Night */
+.mk-hA { background: var(--night); color: #fff; }
+.mk-hA .hero { padding-top: 72px; padding-bottom: 56px; }
+.mk-hA .h1 { color: #fff; }
+.mk-hA .h1 .lime { color: var(--accent); }
+.mk-hA .lede { color: var(--night-text); }
+.mk-hA .lede em { color: #fff; }
+.mk-hA .brush { color: #fff; }
+.mk-hA .mk-dash { background: var(--night-2); border: 1px solid var(--night-line); }
+.mk-hA .dash-tiles li, .mk-hA .dash-biz { background: #2a3035; }
+.mk-hA .mk-foot { border-top: 1px solid var(--night-line); }
+.mk-hA .mk-connect span { color: var(--night-text); }
+.mk-hA .mk-connect strong { color: #fff; }
+
+/* HERO B: Mist with a bridge card */
+.mk-hB { background: var(--mist); position: relative; overflow: hidden; }
+.mk-hB::after { content: ""; position: absolute; right: -120px; top: -80px; width: 520px; height: 520px; border-radius: 999px; border: 70px solid rgba(11,93,91,.05); pointer-events: none; }
+.mk-hB .hero { position: relative; z-index: 1; padding-bottom: 96px; }
+.mk-bridge-wrap { position: relative; z-index: 2; margin-top: -64px; }
+.mk-bridge { background: #fff; border-radius: 20px; box-shadow: 0 18px 44px rgba(18,20,23,.10); padding: 8px 32px; border-top: 4px solid var(--accent); }
+.mk-bridge .mk-connect li::before { background: var(--teal); box-shadow: 0 0 0 5px rgba(11,93,91,.15); }
+.mk-bridge .mk-connect::before { background: var(--teal); }
+.mk-bridge .mk-connect span { color: var(--muted); }
+
+/* HERO C: Split color */
+.mk-hC { overflow: hidden; isolation: isolate; }
+.mk-hC .mk-dash-wrap { position: relative; }
+.mk-hC .mk-dash-wrap::before { content: ""; position: absolute; z-index: -1; top: -64px; bottom: -64px; left: -48px; right: -100vw; background: var(--teal); }
+.mk-hC .hero { padding-top: 64px; padding-bottom: 64px; }
+.mk-hC .mk-dash { box-shadow: 0 24px 50px rgba(0,0,0,.25); }
+
+/* AGENCY A: Dark card with Not / Are */
+.mk-aA .block { background: var(--night); color: #fff; border-radius: 24px; padding: 48px; display: grid; gap: 36px; }
+.mk-aA .top { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 56px; align-items: end; }
+.mk-aA .h2 { color: #fff; }
+.mk-aA .top p { color: var(--night-text); font-size: 18px; margin: 0; }
+.mk-aA .lists { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.mk-aA .list { border-radius: 16px; padding: 24px 26px; }
+.mk-aA .list.not { background: var(--night-2); }
+.mk-aA .list.are { background: var(--accent); color: var(--night); }
+.mk-aA .list h3 { font: 500 13px var(--mono); letter-spacing: .08em; text-transform: uppercase; margin-bottom: 12px; }
+.mk-aA .list.not h3 { color: #B9BEC4; }
+.mk-aA .list ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.mk-aA .list li { padding-left: 28px; position: relative; font-size: 17px; line-height: 1.45; }
+.mk-aA .list.not li { color: var(--night-text); }
+.mk-aA .list.not li::before { content: "\2715"; position: absolute; left: 0; color: #8a9096; }
+.mk-aA .list.are li::before { content: "\2713"; position: absolute; left: 0; font-weight: 700; }
+.mk-aA .btn-ghost { background: transparent; color: #fff; border-color: #fff; }
+.mk-aA .btn-ghost:hover { background: var(--night-2); color: #fff; }
+
+/* AGENCY B: Mist with a pull quote */
+.mk-aB { background: var(--mist); }
+.mk-aB .grid2 { display: grid; grid-template-columns: 5fr 6fr; gap: 40px 64px; align-items: start; }
+.mk-aB .quote { margin-top: 28px; background: var(--night); color: #fff; border-radius: 20px; padding: 32px; font: 700 clamp(24px, 2.4vw, 30px)/1.2 var(--display); letter-spacing: -.01em; border-left: 6px solid var(--accent); }
+.mk-aB .quote small { display: block; margin-top: 14px; font: 500 12px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.mk-aB .mk-copy { display: grid; gap: 16px; font-size: 17px; color: var(--ink-2); background: #fff; border-radius: 20px; padding: 32px; }
+
+/* FAQ A: Mist, help card on the left, question cards on the right */
+.mk-fA { background: var(--mist); }
+.mk-fA .grid2 { display: grid; grid-template-columns: 4fr 7fr; grid-template-areas: "head faq" "help faq"; grid-template-rows: auto 1fr; gap: 24px 56px; align-items: start; }
+.mk-fA .grid2 > h2 { grid-area: head; }
+.mk-fA .grid2 > .help { grid-area: help; margin-top: 0; }
+.mk-fA .grid2 > .faq { grid-area: faq; }
+.mk-fA .help { margin-top: 24px; background: var(--night); color: #fff; border-radius: 20px; padding: 28px; display: grid; gap: 14px; }
+.mk-fA .help h3 { color: #fff; font-size: 22px; }
+.mk-fA .help p { color: var(--night-text); font-size: 16px; margin: 0; }
+.mk-cards.faq { border-top: 0; display: grid; gap: 10px; }
+.mk-cards.faq details { background: #fff; border: 0; border-radius: 14px; padding: 0 22px; }
+.mk-cards.faq details[open] { box-shadow: inset 4px 0 0 var(--accent); }
+.mk-cards.faq details p { padding-right: 0; }
+
+/* FAQ B: Centered */
+.mk-fB { background: var(--mist); }
+.mk-fB .center { max-width: 840px; margin: 0 auto; display: grid; gap: 28px; }
+.mk-fB .head { text-align: center; display: grid; gap: 10px; justify-items: center; }
+.mk-fB .head p { color: var(--ink-2); margin: 0; }
+.mk-fB .after { text-align: center; color: var(--ink-2); }
+
+@media (max-width: 900px) {
+  .mk-hC .mk-dash-wrap::before { top: -32px; bottom: -64px; left: -100vw; }
+  .mk-aA .top, .mk-aA .lists, .mk-aB .grid2 { grid-template-columns: 1fr; }
+  .mk-fA .grid2 { grid-template-columns: 1fr; grid-template-areas: "head" "faq" "help"; grid-template-rows: auto; }
+  .mk-aA .block { padding: 32px 24px; }
+}
+@media (max-width: 700px) {
+  .mk-connect { grid-template-columns: 1fr; }
+  .mk-connect::before { top: 22px; bottom: 22px; left: 6px; right: auto; width: 2px; height: auto; }
+  .mk-connect li { padding: 10px 0 10px 32px; }
+  .mk-connect li::before { position: absolute; left: 0; top: 14px; margin: 0; }
+  .mk-bridge { padding: 16px 20px; }
+  .mk-aB .mk-copy, .mk-aB .quote { padding: 24px; }
+}
+</style>
+
+<div class="wrap mk-intro">
+<p class="eyebrow">Mockups, Not Live</p>
+<h1 class="h2" style="margin-top:8px">Home Page Options</h1>
+<p>Three ways to do the hero, and two each for "We're Not a Marketing Agency" and Common Questions. Look at it on your phone, tablet and desktop. Mix and match: tell me the letter you like for each section. Lines marked as new copy are drafts for your review.</p>
+<div class="mk-jump"><a href="#hero-a">Hero A</a><a href="#hero-b">Hero B</a><a href="#hero-c">Hero C</a><a href="#agency-a">Agency A</a><a href="#agency-b">Agency B</a><a href="#faq-a">Questions A</a><a href="#faq-b">Questions B</a></div>
+</div>
+
+
+
+<!-- HERO A -->
+<div class="mk-label" id="hero-a"><div class="wrap"><span>Hero A: Night</span><span>Dark band, with Brand, Marketing and Systems connected along the bottom</span></div></div>
+<section class="mk-hA">
+<div class="wrap hero">
+<div class="main">
+<p class="eyebrow on-dark">Growth Strategy for Small and Growing Businesses</p>
+<h2 class="h1 hero-car">A Car Can Drive Just Fine and Still Be <span class="lime">Running Wrong</span>.</h2>
+<p class="lede">So can a business. We connect your brand, your marketing and your systems, so you can see what's <em>really</em> happening and grow on what's <span class="brush">actually&nbsp;working</span>.</p>
+</div>
+<div class="panel mk-dash-wrap"><div class="mk-dash">
+<p class="panel-label">What the Dashboards Say</p>
+<ul class="dash-tiles">
+<li><span aria-hidden="true">&#10003;</span> Traffic Up</li>
+<li><span aria-hidden="true">&#10003;</span> Clicks Up</li>
+<li><span aria-hidden="true">&#10003;</span> Opens Up</li>
+<li><span aria-hidden="true">&#10003;</span> 4.8 Stars</li>
+</ul>
+<div class="dash-biz">
+<p>The Business<span class="sr-only">: flat, not growing</span></p>
+<svg viewBox="0 0 300 40" width="100%" aria-hidden="true" preserveAspectRatio="none"><polyline fill="none" stroke="#C8F04B" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke" points="0,22 60,19 120,24 180,21 240,25 300,22"/></svg>
+</div>
+<p class="cap">Every dashboard says you're fine. Put them together and the story changes.</p>
+</div></div>
+</div>
+<div class="mk-foot"><div class="wrap">
+<ul class="mk-connect" aria-label="What we connect">
+<li><strong>Your Brand</strong><span>How you show up when people look you up</span></li>
+<li><strong>Your Marketing</strong><span>How people find you and decide</span></li>
+<li><strong>Your Systems</strong><span>What happens after they say yes</span></li>
+</ul>
+</div></div>
+</section>
+<div class="mk-gap" aria-hidden="true"></div>
+
+<!-- HERO B -->
+<div class="mk-label" id="hero-b"><div class="wrap"><span>Hero B: Mist and a Bridge Card</span><span>Soft gray hero, with a white card that overlaps into the next section</span></div></div>
+<section class="mk-hB">
+<div class="wrap hero">
+<div class="main">
+<p class="eyebrow">Growth Strategy for Small and Growing Businesses</p>
+<h2 class="h1 hero-car">A Car Can Drive Just Fine and Still Be <span class="mark">Running Wrong</span>.</h2>
+<p class="lede">So can a business. We connect your brand, your marketing and your systems, so you can see what's <em>really</em> happening and grow on what's <span class="brush">actually&nbsp;working</span>.</p>
+</div>
+<div class="panel mk-dash-wrap"><div class="mk-dash">
+<p class="panel-label">What the Dashboards Say</p>
+<ul class="dash-tiles">
+<li><span aria-hidden="true">&#10003;</span> Traffic Up</li>
+<li><span aria-hidden="true">&#10003;</span> Clicks Up</li>
+<li><span aria-hidden="true">&#10003;</span> Opens Up</li>
+<li><span aria-hidden="true">&#10003;</span> 4.8 Stars</li>
+</ul>
+<div class="dash-biz">
+<p>The Business<span class="sr-only">: flat, not growing</span></p>
+<svg viewBox="0 0 300 40" width="100%" aria-hidden="true" preserveAspectRatio="none"><polyline fill="none" stroke="#C8F04B" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke" points="0,22 60,19 120,24 180,21 240,25 300,22"/></svg>
+</div>
+<p class="cap">Every dashboard says you're fine. Put them together and the story changes.</p>
+</div></div>
+</div>
+</section>
+<div class="wrap mk-bridge-wrap"><div class="mk-bridge"><ul class="mk-connect" aria-label="What we connect">
+<li><strong>Your Brand</strong><span>How you show up when people look you up</span></li>
+<li><strong>Your Marketing</strong><span>How people find you and decide</span></li>
+<li><strong>Your Systems</strong><span>What happens after they say yes</span></li>
+</ul></div></div>
+<div style="height:40px"></div>
+<div class="mk-gap" aria-hidden="true"></div>
+
+<!-- HERO C -->
+<div class="mk-label" id="hero-c"><div class="wrap"><span>Hero C: Split Color</span><span>White for the message, teal for the proof</span></div></div>
+<section class="mk-hC">
+<div class="wrap hero">
+<div class="main">
+<p class="eyebrow">Growth Strategy for Small and Growing Businesses</p>
+<h2 class="h1 hero-car">A Car Can Drive Just Fine and Still Be <span class="mark">Running Wrong</span>.</h2>
+<p class="lede">So can a business. We connect your brand, your marketing and your systems, so you can see what's <em>really</em> happening and grow on what's <span class="brush">actually&nbsp;working</span>.</p>
+</div>
+<div class="panel mk-dash-wrap"><div class="mk-dash">
+<p class="panel-label">What the Dashboards Say</p>
+<ul class="dash-tiles">
+<li><span aria-hidden="true">&#10003;</span> Traffic Up</li>
+<li><span aria-hidden="true">&#10003;</span> Clicks Up</li>
+<li><span aria-hidden="true">&#10003;</span> Opens Up</li>
+<li><span aria-hidden="true">&#10003;</span> 4.8 Stars</li>
+</ul>
+<div class="dash-biz">
+<p>The Business<span class="sr-only">: flat, not growing</span></p>
+<svg viewBox="0 0 300 40" width="100%" aria-hidden="true" preserveAspectRatio="none"><polyline fill="none" stroke="#C8F04B" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke" points="0,22 60,19 120,24 180,21 240,25 300,22"/></svg>
+</div>
+<p class="cap">Every dashboard says you're fine. Put them together and the story changes.</p>
+</div></div>
+</div>
+</section>
+<div class="mk-gap" aria-hidden="true"></div>
+
+<!-- AGENCY A -->
+<div class="mk-label" id="agency-a"><div class="wrap"><span>Agency A: Dark Card, What We're Not and What We Are</span><span>The two lists are new copy</span></div></div>
+<section class="wrap section mk-aA" aria-label="We're not a marketing agency, option A">
+<div class="block">
+<div class="top">
+<div class="stack"><p class="eyebrow on-dark">What We Are, and What We're Not</p><h2 class="h2">We're Not a Marketing Agency.</h2></div>
+<p>The businesses that get the most out of us bring us in early, when they need their marketing and their systems working together and want proof that they are.</p>
+</div>
+<div class="lists">
+<div class="list not"><h3>What We're Not</h3><ul><li>An agency that only runs one piece, like your ads or your social</li><li>An IT shop</li><li>A plan handed over on the way out the door</li></ul></div>
+<div class="list are"><h3>What We Are</h3><ul><li>One connected strategy, built around your goals</li><li>Right alongside your team, or bringing ours to do the work</li><li>Still here, reading the signals and telling you when it's time to change course</li><li>Fluent in technology, digital and marketing, so there's no learning curve</li></ul></div>
+</div>
+<div class="btn-row"><a class="btn btn-accent" href="/book/">Book a Strategy Call</a><a class="btn btn-ghost" href="/services/">See Our Services</a></div>
+</div>
+</section>
+<div class="mk-gap" aria-hidden="true"></div>
+
+<!-- AGENCY B -->
+<div class="mk-label" id="agency-b"><div class="wrap"><span>Agency B: Pull Quote and Card</span><span>Same copy as today, plus one pull quote</span></div></div>
+<section class="mk-aB" aria-label="We're not a marketing agency, option B">
+<div class="wrap section grid2">
+<div>
+<p class="eyebrow">What We Are, and What We're Not</p>
+<h2 class="h2" style="margin-top:10px">We're Not a Marketing Agency.</h2>
+<p class="quote">We sit down with you, build one connected strategy and then we stay.<small>How We Work</small></p>
+</div>
+<div class="mk-copy">
+<p>We're not an IT shop or an agency that only runs one piece, like your ads or your social. The businesses that get the most out of us bring us in early, when they need their marketing and their systems working together and want proof that they are. We sit down with you and build a connected strategy around your goals. Then we stay. We work alongside your team, or bring ours to do the work, and we keep reading the signals in your business so you know what's working, what to protect and when it's time to change course.</p>
+<p>We've spent years in technology, digital and marketing ourselves, so there's no learning curve. We already speak the language. That's how we keep all the work connected, and keep you on one strategy instead of a handful of separate ones.</p>
+<div class="btn-row" style="margin-top:8px"><a class="btn btn-dark" href="/book/">Book a Strategy Call</a><a class="btn btn-ghost" href="/services/">See Our Services</a></div>
+</div>
+</div>
+</section>
+<div class="mk-gap" aria-hidden="true"></div>
+
+<!-- FAQ A -->
+<div class="mk-label" id="faq-a"><div class="wrap"><span>Questions A: Help Card and Question Cards</span><span>The "Still Have a Question?" card is new copy</span></div></div>
+<section class="mk-fA" aria-label="Common questions, option A">
+<div class="wrap section grid2">
+<h2 class="h2 sm">Common Questions</h2>
+<div class="help"><h3>Still Have a Question?</h3><p>Ask us on a free 30-minute call. No pitch, just a real conversation about your business.</p><a class="btn btn-accent" href="/book/" style="justify-self:start">Book a Call</a></div>
+<div class="faq mk-cards"><details open><summary><h3>What Does Parkland Consulting Group Do?</h3></summary><p>Parkland Consulting Group is a growth strategy firm in Atlanta for small and growing businesses. We connect your brand, your marketing and your systems so you can see what's really happening, then read the signals in your data, find the patterns behind them and decide where to grow, how to scale and how to communicate. We're not a marketing agency. We set the plan and stay in it, bringing our team where you need one and making sure the teams you already have are moving the business where you want it to go. Services include Check Engine, Under the Hood, Growth Strategy, Scale Strategy and Communication Strategy.</p></details>
+<details><summary><h3>What Do You Mean by Signals?</h3></summary><p>Signals are the small movements in your data that show what's happening in your business right now, early enough to act on, like a dip in renewals or repeat sales, or the same question showing up in every inbox. Insights explain what already happened. We read the signals first, find the patterns behind them, make the move, and then use the insights to sharpen what comes next.</p></details>
+<details><summary><h3>What Kinds of Businesses Do You Work With?</h3></summary><p>Small and growing organizations in any industry. Clients have included retail and ecommerce brands, professional and service businesses, beauty and wellness studios, early education centers and food and beverage brands, whether they sell products, services or both. The industry changes the details, not the approach: we read the signals in your data, find the patterns behind them and show you what to focus on.</p></details>
+<details><summary><h3>Do You Only Work With Businesses in Atlanta?</h3></summary><p>No. Parkland is based in Atlanta and works with businesses across the United States.</p></details>
+<details><summary><h3>How Do I Get Started?</h3></summary><p>Most clients start with a free 30-minute call, then Under the Hood, a three-to-four-week digital brand audit. It gives you a clear, ranked 90-day plan before any bigger commitment.</p></details>
+</div>
+</div>
+</section>
+<div class="mk-gap" aria-hidden="true"></div>
+
+<!-- FAQ B -->
+<div class="mk-label" id="faq-b"><div class="wrap"><span>Questions B: Centered</span><span>One column in the middle, cards on soft gray</span></div></div>
+<section class="mk-fB" aria-label="Common questions, option B">
+<div class="wrap section center">
+<div class="head"><h2 class="h2 sm">Common Questions</h2><p>The things leaders ask us most before we start.</p></div>
+<div class="faq mk-cards"><details><summary><h3>What Does Parkland Consulting Group Do?</h3></summary><p>Parkland Consulting Group is a growth strategy firm in Atlanta for small and growing businesses. We connect your brand, your marketing and your systems so you can see what's really happening, then read the signals in your data, find the patterns behind them and decide where to grow, how to scale and how to communicate. We're not a marketing agency. We set the plan and stay in it, bringing our team where you need one and making sure the teams you already have are moving the business where you want it to go. Services include Check Engine, Under the Hood, Growth Strategy, Scale Strategy and Communication Strategy.</p></details>
+<details><summary><h3>What Do You Mean by Signals?</h3></summary><p>Signals are the small movements in your data that show what's happening in your business right now, early enough to act on, like a dip in renewals or repeat sales, or the same question showing up in every inbox. Insights explain what already happened. We read the signals first, find the patterns behind them, make the move, and then use the insights to sharpen what comes next.</p></details>
+<details><summary><h3>What Kinds of Businesses Do You Work With?</h3></summary><p>Small and growing organizations in any industry. Clients have included retail and ecommerce brands, professional and service businesses, beauty and wellness studios, early education centers and food and beverage brands, whether they sell products, services or both. The industry changes the details, not the approach: we read the signals in your data, find the patterns behind them and show you what to focus on.</p></details>
+<details><summary><h3>Do You Only Work With Businesses in Atlanta?</h3></summary><p>No. Parkland is based in Atlanta and works with businesses across the United States.</p></details>
+<details><summary><h3>How Do I Get Started?</h3></summary><p>Most clients start with a free 30-minute call, then Under the Hood, a three-to-four-week digital brand audit. It gives you a clear, ranked 90-day plan before any bigger commitment.</p></details>
+</div>
+<p class="after">Didn't see yours? <a href="/book/">Book a free 30-minute call</a> and ask us.</p>
+</div>
+</section>
+</main>
+
+
+<footer class="site-footer">
+<div class="wrap">
+<div class="foot-top">
+<div class="foot-brand">
+<a class="brand brand-light" href="/" aria-label="Parkland Consulting Group home">
+<svg class="brand-mark" width="44" height="24" viewBox="0 0 44 24" aria-hidden="true"><circle cx="10" cy="12" r="9" fill="#fff" fill-opacity="0.16"/><circle cx="22" cy="12" r="9" fill="#fff" fill-opacity="0.4"/><circle cx="34" cy="12" r="9" fill="#fff"/><circle cx="34" cy="12" r="3.6" fill="#121417"/></svg>
+<span class="brand-word"><span class="brand-name">PARKLAND</span><span class="brand-sub" aria-hidden="true"><span>C</span><span>O</span><span>N</span><span>S</span><span>U</span><span>L</span><span>T</span><span>I</span><span>N</span><span>G</span><span>&nbsp;</span><span>G</span><span>R</span><span>O</span><span>U</span><span>P</span></span></span>
+</a>
+<p class="foot-line">Grow on Patterns, Not Hunches.</p>
+<a class="foot-cta" href="/book/">Book a Call</a>
+</div>
+<nav class="foot-cols" aria-label="Footer">
+<div class="foot-col">
+<p class="foot-head">Explore</p>
+<a href="/check-engine/">Check Engine</a>
+<a href="/services/under-the-hood/">Under the Hood</a>
+<a href="/services/">Services</a>
+<a href="/insights/">Blog</a>
+<a href="/about/">About</a>
+</div>
+<div class="foot-col">
+<p class="foot-head">Clients</p>
+<a href="/clients" target="_blank" rel="noopener">Client Login<span class="sr-only"> (opens in a new tab)</span></a>
+<a href="/support/">Support</a>
+</div>
+<div class="foot-col foot-connect">
+<p class="foot-head">Connect</p>
+<a href="mailto:info@parkland.consulting">info@parkland.consulting</a>
+<a href="tel:+16785878299">(678) 587-8299</a>
+<a href="https://www.linkedin.com/company/parkland-consulting-group/">Parkland on LinkedIn</a>
+<a href="https://www.linkedin.com/in/charnell-smith-landry-611b3121">Charnell on LinkedIn</a>
+</div>
+</nav>
+</div>
+<div class="foot-bottom">
+<span>© 2026 Parkland Consulting Group · Atlanta, GA</span>
+<nav class="foot-legal" aria-label="Legal">
+<a href="/terms/">Terms</a>
+<a href="/privacy/">Privacy</a>
+<a href="/refund-policy/">Refunds</a>
+<a href="/accessibility/">Accessibility</a>
+</nav>
+</div>
+</div>
+</footer>
+<script>
+(function(){var b=document.querySelector(".menu-toggle"),n=document.getElementById("site-nav");if(b&&n){b.addEventListener("click",function(){var o=n.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");b.textContent=o?"Close":"Menu";});}
+document.querySelectorAll(".sub-toggle").forEach(function(t){var item=t.closest(".has-sub");t.addEventListener("click",function(e){e.stopPropagation();var o=item.classList.toggle("sub-open");t.setAttribute("aria-expanded",o?"true":"false");});});
+document.addEventListener("click",function(e){document.querySelectorAll(".has-sub.sub-open").forEach(function(i){if(!i.contains(e.target)){i.classList.remove("sub-open");i.querySelector(".sub-toggle").setAttribute("aria-expanded","false");}});});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){document.querySelectorAll(".has-sub.sub-open").forEach(function(i){i.classList.remove("sub-open");var t=i.querySelector(".sub-toggle");t.setAttribute("aria-expanded","false");t.focus();});}});})();
+</script>
+<script src="/assets/site.js?v=5105c200" defer></script>
+</body>
+</html>

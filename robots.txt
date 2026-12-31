@@ -2,6 +2,7 @@
 User-agent: *
 Allow: /
 Disallow: /thanks/
+Disallow: /mockups/
 
 # Search and AI answer engines, named explicitly
 User-agent: Googlebot
@@ -21,5 +22,6 @@ User-agent: Applebot-Extended
 User-agent: meta-externalagent
 Allow: /
 Disallow: /thanks/
+Disallow: /mockups/
 
 Sitemap: https://parkland.consulting/sitemap.xml
